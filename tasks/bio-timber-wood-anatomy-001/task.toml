@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/bio-timber-wood-anatomy-001"
+version = "0.1.0"
+description = "Blind forensic wood-anatomy identification across 16 transverse semi-thin histological micrographs of four congeneric African mahogany timber species (Entandrophragma spp.) from strictly disjoint xylarium tree vouchers without class-count disclosure."
+keywords = ["wood-anatomy", "forestry", "botany", "xylarium", "microscopy", "micro-perception", "cites"]
+
+[agent]
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+
+[metadata]
+domain = "D03 Life Sciences & Agri-Food"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+audio_removed = true
+image_count = 28
+image_resolution = "512x512"
+source_platform = "zenodo_tervuren_xylarium"
+source_id = "zenodo-235668-entandrophragma-4spp-2.5x"
+source_license = "CC-BY-4.0"
+reward_rule = "exact_match_16_of_16_species"
+face_policy = "strict_zero_face"

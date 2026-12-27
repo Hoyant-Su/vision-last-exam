@@ -1,0 +1,23 @@
+{
+  "task_id": "bio-timber-wood-anatomy-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "airgapped": true,
+  "web_search": "disabled",
+  "elapsed_sec": 668.2,
+  "timed_out": false,
+  "command_executions": 14,
+  "usage": {
+    "input_tokens": 2877521,
+    "cached_input_tokens": 2772936,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 13382,
+    "reasoning_output_tokens": 7240
+  },
+  "has_answer_json": true,
+  "reward": 0,
+  "accuracy": 0.6875,
+  "correct": 11,
+  "total": 16,
+  "failure_attribution": "Under airgapped execution (web_search=disabled), GPT-6.3 Astra xhigh ran 14 local analysis commands over 668.2 s and produced a schema-valid answer.json, scoring 11/16 (68.75%, reward = 0) with 5 genuine wood-anatomical misclassifications (sections 09, 12, 13, 14, 16). Failure reflects fine-grained histological micro-perception limits across staining variation rather than prompt ambiguity or timeouts."
+}

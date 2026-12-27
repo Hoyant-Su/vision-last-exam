@@ -1,0 +1,6 @@
+Third-Party Data Attribution
+
+Source: Wood transverse cross-section micro-imagery from 77 commercial Central-African timber species (Royal Museum for Central Africa, Tervuren Xylarium, Belgium), via Zenodo.
+DOI: https://doi.org/10.5281/zenodo.235668
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0).
+Modifications: Selected 12 reference and 16 blind query transverse sections across four congeneric Entandrophragma species from 28 distinct museum voucher trees, center-cropped to 512x512 lossless RGB PNGs, and stripped all metadata.
