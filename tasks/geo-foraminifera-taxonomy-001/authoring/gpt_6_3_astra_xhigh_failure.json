@@ -1,0 +1,23 @@
+{
+  "task_id": "geo-foraminifera-taxonomy-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "airgapped": true,
+  "web_search": "disabled",
+  "elapsed_sec": 973.5,
+  "timed_out": false,
+  "command_executions": 38,
+  "usage": {
+    "input_tokens": 4218018,
+    "cached_input_tokens": 4099597,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 22237,
+    "reasoning_output_tokens": 14543
+  },
+  "has_answer_json": true,
+  "reward": 0,
+  "accuracy": 0.6111111111111112,
+  "correct": 11,
+  "total": 18,
+  "failure_attribution": "Under airgapped execution (web_search=disabled), GPT-6.3 Astra xhigh ran 38 local analysis commands over 973.5 s and produced a schema-valid answer.json, scoring 11/18 (61.11%, reward = 0) with 7 genuine taxonomic misclassifications (specimens 02, 03, 04, 06, 07, 08, 15). Failure stems from genuine micro-morphological similarity across cryptic globigeriniform foraminifera rather than prompt ambiguity or timeouts."
+}

@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/geo-foraminifera-taxonomy-001"
+version = "0.1.0"
+description = "Blind micropaleontological taxonomic classification of 18 calcareous planktonic foraminifera microfossils across six morphologically cryptic globigeriniform paleoceanographic species without class-count disclosure."
+keywords = ["micropaleontology", "foraminifera", "paleoceanography", "earth-sciences", "microscopy", "micro-perception"]
+
+[agent]
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+
+[metadata]
+domain = "D05 Civil & Earth Sciences"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+audio_removed = true
+image_count = 36
+image_resolution = "320x320"
+source_platform = "zenodo_endless_forams"
+source_id = "zenodo-3996436-endless-forams-6cryptic-globigeriniform"
+source_license = "CC-BY-4.0"
+reward_rule = "exact_match_18_of_18_classifications"
+face_policy = "strict_zero_face"
