@@ -1,0 +1,127 @@
+{
+  "dataset": "TUM RGB-D Benchmark (freiburg3 pre-undistorted pinhole camera + 100 Hz optical motion capture ground truth)",
+  "citation": "J. Sturm, N. Engelhard, F. Endres, W. Burgard, and D. Cremers. A Benchmark for the Evaluation of RGB-D SLAM Systems. IROS 2012.",
+  "license": "CC-BY-3.0",
+  "clips": [
+    {
+      "clip_id": "CLIP_01",
+      "tum_sequence": "rgbd_dataset_freiburg3_structure_texture_far",
+      "raw_start_index": 220,
+      "raw_stride": 2,
+      "reversed": false,
+      "frame_range": [
+        0,
+        44
+      ],
+      "gt_displacement_m": 0.6146
+    },
+    {
+      "clip_id": "CLIP_02",
+      "tum_sequence": "rgbd_dataset_freiburg3_large_cabinet",
+      "raw_start_index": 120,
+      "raw_stride": 2,
+      "reversed": true,
+      "frame_range": [
+        45,
+        89
+      ],
+      "gt_displacement_m": 1.0248
+    },
+    {
+      "clip_id": "CLIP_03",
+      "tum_sequence": "rgbd_dataset_freiburg3_structure_texture_near",
+      "raw_start_index": 220,
+      "raw_stride": 2,
+      "reversed": false,
+      "frame_range": [
+        90,
+        134
+      ],
+      "gt_displacement_m": 0.4555
+    },
+    {
+      "clip_id": "CLIP_04",
+      "tum_sequence": "rgbd_dataset_freiburg3_structure_texture_far",
+      "raw_start_index": 620,
+      "raw_stride": 2,
+      "reversed": true,
+      "frame_range": [
+        135,
+        179
+      ],
+      "gt_displacement_m": 0.5019
+    },
+    {
+      "clip_id": "CLIP_05",
+      "tum_sequence": "rgbd_dataset_freiburg3_structure_texture_far",
+      "raw_start_index": 480,
+      "raw_stride": 2,
+      "reversed": false,
+      "frame_range": [
+        180,
+        224
+      ],
+      "gt_displacement_m": 0.5907
+    },
+    {
+      "clip_id": "CLIP_06",
+      "tum_sequence": "rgbd_dataset_freiburg3_structure_texture_far",
+      "raw_start_index": 340,
+      "raw_stride": 2,
+      "reversed": false,
+      "frame_range": [
+        225,
+        269
+      ],
+      "gt_displacement_m": 0.4951
+    },
+    {
+      "clip_id": "CLIP_07",
+      "tum_sequence": "rgbd_dataset_freiburg3_structure_texture_near",
+      "raw_start_index": 100,
+      "raw_stride": 2,
+      "reversed": true,
+      "frame_range": [
+        270,
+        314
+      ],
+      "gt_displacement_m": 0.5423
+    },
+    {
+      "clip_id": "CLIP_08",
+      "tum_sequence": "rgbd_dataset_freiburg3_large_cabinet",
+      "raw_start_index": 490,
+      "raw_stride": 2,
+      "reversed": true,
+      "frame_range": [
+        315,
+        359
+      ],
+      "gt_displacement_m": 1.3608
+    },
+    {
+      "clip_id": "CLIP_09",
+      "tum_sequence": "rgbd_dataset_freiburg3_structure_texture_far",
+      "raw_start_index": 760,
+      "raw_stride": 2,
+      "reversed": false,
+      "frame_range": [
+        360,
+        404
+      ],
+      "gt_displacement_m": 0.5551
+    },
+    {
+      "clip_id": "CLIP_10",
+      "tum_sequence": "rgbd_dataset_freiburg3_structure_texture_far",
+      "raw_start_index": 100,
+      "raw_stride": 2,
+      "reversed": true,
+      "frame_range": [
+        405,
+        449
+      ],
+      "gt_displacement_m": 0.7182
+    }
+  ]
+}

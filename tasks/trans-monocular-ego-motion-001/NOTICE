@@ -1,0 +1,8 @@
+This task includes silent video clips derived from the TUM RGB-D Benchmark (freiburg3_structure_texture_near, freiburg3_structure_texture_far, and freiburg3_large_cabinet):
+
+J. Sturm, N. Engelhard, F. Endres, W. Burgard, and D. Cremers.
+"A Benchmark for the Evaluation of RGB-D SLAM Systems."
+IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2012.
+https://cvg.cit.tum.de/data/datasets/rgbd-dataset
+
+Licensed under Creative Commons Attribution 3.0 Unported (CC-BY-3.0).

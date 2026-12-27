@@ -1,0 +1,83 @@
+{
+  "camera": {
+    "fx": 535.4,
+    "fy": 539.2,
+    "cx": 320.1,
+    "cy": 247.6,
+    "width": 640,
+    "height": 480
+  },
+  "fps": 15,
+  "clips": [
+    {
+      "clip_id": "CLIP_01",
+      "start_frame": 0,
+      "end_frame": 44,
+      "start_sec": 0.0,
+      "end_sec": 3.0
+    },
+    {
+      "clip_id": "CLIP_02",
+      "start_frame": 45,
+      "end_frame": 89,
+      "start_sec": 3.0,
+      "end_sec": 6.0
+    },
+    {
+      "clip_id": "CLIP_03",
+      "start_frame": 90,
+      "end_frame": 134,
+      "start_sec": 6.0,
+      "end_sec": 9.0
+    },
+    {
+      "clip_id": "CLIP_04",
+      "start_frame": 135,
+      "end_frame": 179,
+      "start_sec": 9.0,
+      "end_sec": 12.0
+    },
+    {
+      "clip_id": "CLIP_05",
+      "start_frame": 180,
+      "end_frame": 224,
+      "start_sec": 12.0,
+      "end_sec": 15.0
+    },
+    {
+      "clip_id": "CLIP_06",
+      "start_frame": 225,
+      "end_frame": 269,
+      "start_sec": 15.0,
+      "end_sec": 18.0
+    },
+    {
+      "clip_id": "CLIP_07",
+      "start_frame": 270,
+      "end_frame": 314,
+      "start_sec": 18.0,
+      "end_sec": 21.0
+    },
+    {
+      "clip_id": "CLIP_08",
+      "start_frame": 315,
+      "end_frame": 359,
+      "start_sec": 21.0,
+      "end_sec": 24.0
+    },
+    {
+      "clip_id": "CLIP_09",
+      "start_frame": 360,
+      "end_frame": 404,
+      "start_sec": 24.0,
+      "end_sec": 27.0
+    },
+    {
+      "clip_id": "CLIP_10",
+      "start_frame": 405,
+      "end_frame": 449,
+      "start_sec": 27.0,
+      "end_sec": 30.0
+    }
+  ]
+}

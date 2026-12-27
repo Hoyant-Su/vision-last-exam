@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/trans-monocular-ego-motion-001"
+version = "0.1.0"
+description = "Calibrated monocular 3D camera ego-motion rotation vector and scale-invariant unit translation direction decoding across 10 motion-capture-grounded video clips"
+keywords = ["vle", "superhuman-vision", "visual-odometry", "monocular-ego-motion", "epipolar-geometry", "sfm", "trans"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "tum_rgbd"
+source_id = "freiburg3_structure_texture_and_large_cabinet_ego_motion"
+source_license = "CC-BY-3.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "640x480"
+video_fps = 15
+video_duration_sec = 30
+reward_rule = "binary pass/fail {0, 1}: 1 iff mean 3D geodesic rotation error <= 2.5 deg, every clip rotation error <= 5.0 deg, mean 3D unit translation direction error <= 5.0 deg, every clip direction error <= 10.0 deg, and Spearman rho >= 0.90 on rotation magnitudes"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

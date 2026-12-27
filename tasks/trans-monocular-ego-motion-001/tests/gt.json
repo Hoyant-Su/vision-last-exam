@@ -1,0 +1,134 @@
+{
+  "clips": {
+    "CLIP_01": {
+      "rotation_angle_deg": 5.308,
+      "rotvec_deg": [
+        2.534,
+        4.644,
+        -0.437
+      ],
+      "translation_dir": [
+        -0.99397,
+        -0.06671,
+        0.08707
+      ]
+    },
+    "CLIP_02": {
+      "rotation_angle_deg": 26.245,
+      "rotvec_deg": [
+        -1.333,
+        -25.381,
+        -6.547
+      ],
+      "translation_dir": [
+        0.99233,
+        -0.06167,
+        0.10714
+      ]
+    },
+    "CLIP_03": {
+      "rotation_angle_deg": 33.956,
+      "rotvec_deg": [
+        -0.832,
+        27.429,
+        20.0
+      ],
+      "translation_dir": [
+        -0.98663,
+        -0.10995,
+        0.12029
+      ]
+    },
+    "CLIP_04": {
+      "rotation_angle_deg": 16.475,
+      "rotvec_deg": [
+        -3.998,
+        -15.157,
+        -5.07
+      ],
+      "translation_dir": [
+        0.98633,
+        0.00036,
+        0.1648
+      ]
+    },
+    "CLIP_05": {
+      "rotation_angle_deg": 10.845,
+      "rotvec_deg": [
+        -1.103,
+        7.619,
+        7.639
+      ],
+      "translation_dir": [
+        -0.98338,
+        -0.11767,
+        0.13827
+      ]
+    },
+    "CLIP_06": {
+      "rotation_angle_deg": 16.376,
+      "rotvec_deg": [
+        0.859,
+        15.219,
+        5.985
+      ],
+      "translation_dir": [
+        -0.8973,
+        -0.23461,
+        0.37392
+      ]
+    },
+    "CLIP_07": {
+      "rotation_angle_deg": 2.89,
+      "rotvec_deg": [
+        -1.977,
+        -1.89,
+        -0.934
+      ],
+      "translation_dir": [
+        0.9921,
+        0.11316,
+        -0.0542
+      ]
+    },
+    "CLIP_08": {
+      "rotation_angle_deg": 27.243,
+      "rotvec_deg": [
+        -1.377,
+        -24.341,
+        -12.157
+      ],
+      "translation_dir": [
+        0.8454,
+        -0.19691,
+        0.49651
+      ]
+    },
+    "CLIP_09": {
+      "rotation_angle_deg": 14.821,
+      "rotvec_deg": [
+        -0.842,
+        14.574,
+        2.56
+      ],
+      "translation_dir": [
+        -0.99971,
+        -0.01554,
+        0.01866
+      ]
+    },
+    "CLIP_10": {
+      "rotation_angle_deg": 9.985,
+      "rotvec_deg": [
+        2.569,
+        -8.629,
+        -4.318
+      ],
+      "translation_dir": [
+        0.93174,
+        -0.18396,
+        0.31309
+      ]
+    }
+  }
+}
