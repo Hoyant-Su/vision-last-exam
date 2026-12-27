@@ -5,7 +5,7 @@ You are performing blind forensic paleographic authentication on **16 historical
 - Known non-autograph imitations/forgeries (`"forgery"`): `/workspace/references/ref_forgery_01.png` through `ref_forgery_04.png`
 
 **Blind Query Plates (`/workspace/queries/`):**
-- `/workspace/queries/plate_01.png` through `/workspace/queries/plate_16.png` (drawn from archival manuscripts across multiple repositories with margins, stamps, and color tint removed; class counts are not necessarily equal and are not disclosed—evaluate each plate independently).
+- `/workspace/queries/plate_01.png` through `/workspace/queries/plate_16.png` (drawn from archival manuscripts strictly disjoint by original manuscript shelfmark from all reference plates, with margins, stamps, watermarks, and paper color tint removed; class counts are unequal and not disclosed—evaluate each plate independently).
 
 Analyze micro-paleographic invariants—letterform ductus, ascender/descender curvature, ligature joins, pen-nib stroke taper, slant rhythm, and word-spacing proportions—to classify each query plate as `"authentic"` or `"forgery"`.
 
