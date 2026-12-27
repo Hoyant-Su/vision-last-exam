@@ -1,0 +1,174 @@
+{
+  "chosen_fields": [
+    {
+      "field_id": "field_01",
+      "star_name": "Wolf358",
+      "gaia_dr3_source_id": 3864615459886222464,
+      "gmag": 10.29,
+      "date1": "1953-04-15T05:43:00",
+      "date2": "1991-01-23T09:43:00",
+      "brightness_ranks": [
+        10,
+        4
+      ],
+      "oracle_errs": {
+        "d_rot": 0.148,
+        "d_pm_pct": 2.455,
+        "d_pa": 3.272
+      }
+    },
+    {
+      "field_id": "field_02",
+      "star_name": "Teegarden",
+      "gaia_dr3_source_id": 35227046884571776,
+      "gmag": 12.26,
+      "date1": "1951-11-27T05:17:00",
+      "date2": "1989-11-04T06:53:00",
+      "brightness_ranks": [
+        6,
+        2
+      ],
+      "oracle_errs": {
+        "d_rot": 0.038,
+        "d_pm_pct": 0.101,
+        "d_pa": 0.007
+      }
+    },
+    {
+      "field_id": "field_03",
+      "star_name": "GJ1286",
+      "gaia_dr3_source_id": 2640434056928150400,
+      "gmag": 12.62,
+      "date1": "1954-07-27T10:65:00",
+      "date2": "1989-11-01T10:23:00",
+      "brightness_ranks": [
+        0,
+        4
+      ],
+      "oracle_errs": {
+        "d_rot": 0.095,
+        "d_pm_pct": 2.959,
+        "d_pa": 1.576
+      }
+    },
+    {
+      "field_id": "field_04",
+      "star_name": "VanMaanen2",
+      "gaia_dr3_source_id": 2552928187080872832,
+      "gmag": 12.3,
+      "date1": "1953-10-31T05:88:00",
+      "date2": "1994-08-10T10:42:00",
+      "brightness_ranks": [
+        9,
+        8
+      ],
+      "oracle_errs": {
+        "d_rot": 0.031,
+        "d_pm_pct": 1.876,
+        "d_pa": 1.556
+      }
+    },
+    {
+      "field_id": "field_05",
+      "star_name": "G158-27",
+      "gaia_dr3_source_id": 2441630500517079808,
+      "gmag": 11.77,
+      "date1": "1954-09-04T08:27:00",
+      "date2": "1994-08-31T16:14:00",
+      "brightness_ranks": [
+        1,
+        4
+      ],
+      "oracle_errs": {
+        "d_rot": 0.038,
+        "d_pm_pct": 0.207,
+        "d_pa": 0.669
+      }
+    },
+    {
+      "field_id": "field_06",
+      "star_name": "Ross47",
+      "gaia_dr3_source_id": 3340477717172813568,
+      "gmag": 10.11,
+      "date1": "1951-11-04T09:70:00",
+      "date2": "1991-11-09T09:42:00",
+      "brightness_ranks": [
+        48,
+        39
+      ],
+      "oracle_errs": {
+        "d_rot": 0.027,
+        "d_pm_pct": 0.702,
+        "d_pa": 3.029
+      }
+    },
+    {
+      "field_id": "field_07",
+      "star_name": "Wolf359",
+      "gaia_dr3_source_id": 3864972938605115520,
+      "gmag": 11.04,
+      "date1": "1953-04-15T05:43:00",
+      "date2": "1995-02-25T07:05:00",
+      "brightness_ranks": [
+        10,
+        10
+      ],
+      "oracle_errs": {
+        "d_rot": 0.06,
+        "d_pm_pct": 1.306,
+        "d_pa": 0.213
+      }
+    },
+    {
+      "field_id": "field_08",
+      "star_name": "Wolf489",
+      "gaia_dr3_source_id": 3713594960831605760,
+      "gmag": 14.38,
+      "date1": "1950-04-19T07:68:00",
+      "date2": "1993-05-12T05:38:00",
+      "brightness_ranks": [
+        0,
+        7
+      ],
+      "oracle_errs": {
+        "d_rot": 0.036,
+        "d_pm_pct": 1.193,
+        "d_pa": 0.076
+      }
+    },
+    {
+      "field_id": "field_09",
+      "star_name": "LHS292",
+      "gaia_dr3_source_id": 3757613049856225792,
+      "gmag": 12.84,
+      "date1": "1954-04-01T05:47:00",
+      "date2": "1986-01-10T17:08:00",
+      "brightness_ranks": [
+        0,
+        8
+      ],
+      "oracle_errs": {
+        "d_rot": 0.091,
+        "d_pm_pct": 1.383,
+        "d_pa": 0.885
+      }
+    },
+    {
+      "field_id": "field_10",
+      "star_name": "GJ1111",
+      "gaia_dr3_source_id": 703790044252850688,
+      "gmag": 12.17,
+      "date1": "1955-03-21T04:30:00",
+      "date2": "1989-12-01T09:98:00",
+      "brightness_ranks": [
+        6,
+        10
+      ],
+      "oracle_errs": {
+        "d_rot": 0.02,
+        "d_pm_pct": 1.468,
+        "d_pa": 0.093
+      }
+    }
+  ]
+}

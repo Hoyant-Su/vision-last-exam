@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-stellar-propermotion-001"
+version = "0.1.0"
+description = "Blind multi-epoch dense star-field plate registration and high-proper-motion vector inversion against ESA Gaia DR3 across 10 Palomar sky fields"
+keywords = ["vle", "superhuman-vision", "astronomy", "astrometry", "proper-motion", "star-field", "hyper-capacity", "phys"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "stsci_dss_gaia_dr3"
+source_id = "poss1-poss2-gaia-dr3-10field-astrometry"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 20
+image_resolution = "variable"
+reward_rule = "binary pass/fail {0, 1}: 1 iff across all 10 fields rotation_deg error <= 1.0 deg, epoch1_xy error <= 3.0 px, epoch2_xy error <= 4.5 px, every pm_total_arcsec_yr relative error <= 5.0% with mean <= 3.0%, every pm_pa_deg circular error <= 4.0 deg with mean <= 2.0 deg, and Spearman rank correlation >= 0.95 on pm_total_arcsec_yr"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

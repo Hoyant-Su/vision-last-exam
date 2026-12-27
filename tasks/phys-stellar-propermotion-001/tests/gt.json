@@ -1,0 +1,134 @@
+{
+  "fields": {
+    "field_01": {
+      "rotation_deg": 112.34,
+      "pm_total_arcsec_yr": 1.1846,
+      "pm_pa_deg": 226.2897,
+      "epoch1_xy": [
+        146.0,
+        146.0
+      ],
+      "epoch2_xy": [
+        199.0,
+        163.0
+      ]
+    },
+    "field_02": {
+      "rotation_deg": 330.22,
+      "pm_total_arcsec_yr": 5.1226,
+      "pm_pa_deg": 137.9787,
+      "epoch1_xy": [
+        195.89,
+        109.84
+      ],
+      "epoch2_xy": [
+        100.97,
+        216.98
+      ]
+    },
+    "field_03": {
+      "rotation_deg": 144.17,
+      "pm_total_arcsec_yr": 1.1484,
+      "pm_pa_deg": 137.1207,
+      "epoch1_xy": [
+        162.94,
+        146.95
+      ],
+      "epoch2_xy": [
+        204.99,
+        177.0
+      ]
+    },
+    "field_04": {
+      "rotation_deg": 148.54,
+      "pm_total_arcsec_yr": 2.9784,
+      "pm_pa_deg": 155.5784,
+      "epoch1_xy": [
+        168.0,
+        127.0
+      ],
+      "epoch2_xy": [
+        244.0,
+        143.01
+      ]
+    },
+    "field_05": {
+      "rotation_deg": 228.76,
+      "pm_total_arcsec_yr": 2.0599,
+      "pm_pa_deg": 203.203,
+      "epoch1_xy": [
+        146.03,
+        136.0
+      ],
+      "epoch2_xy": [
+        137.0,
+        163.0
+      ]
+    },
+    "field_06": {
+      "rotation_deg": 127.37,
+      "pm_total_arcsec_yr": 2.5401,
+      "pm_pa_deg": 128.1575,
+      "epoch1_xy": [
+        180.0,
+        137.0
+      ],
+      "epoch2_xy": [
+        220.01,
+        202.98
+      ]
+    },
+    "field_07": {
+      "rotation_deg": 205.28,
+      "pm_total_arcsec_yr": 4.7153,
+      "pm_pa_deg": 235.0799,
+      "epoch1_xy": [
+        112.02,
+        124.98
+      ],
+      "epoch2_xy": [
+        77.0,
+        163.0
+      ]
+    },
+    "field_08": {
+      "rotation_deg": 38.6,
+      "pm_total_arcsec_yr": 3.8983,
+      "pm_pa_deg": 253.4017,
+      "epoch1_xy": [
+        107.03,
+        141.02
+      ],
+      "epoch2_xy": [
+        261.0,
+        150.0
+      ]
+    },
+    "field_09": {
+      "rotation_deg": 151.83,
+      "pm_total_arcsec_yr": 1.636,
+      "pm_pa_deg": 159.2721,
+      "epoch1_xy": [
+        160.97,
+        138.09
+      ],
+      "epoch2_xy": [
+        202.99,
+        168.0
+      ]
+    },
+    "field_10": {
+      "rotation_deg": 333.9,
+      "pm_total_arcsec_yr": 1.2709,
+      "pm_pa_deg": 241.2027,
+      "epoch1_xy": [
+        143.05,
+        149.03
+      ],
+      "epoch2_xy": [
+        182.99,
+        191.01
+      ]
+    }
+  }
+}

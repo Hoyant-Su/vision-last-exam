@@ -1,0 +1,115 @@
+{
+  "coordinate_convention": "epoch1 is North-up East-left (+x West, +y South); rotation_deg is CCW angle from epoch1 to epoch2; pm_pa_deg is celestial position angle East of North in [0, 360)",
+  "fields": {
+    "field_01": {
+      "epoch1_image": "sky_plates/field_01_epoch1.png",
+      "epoch2_image": "sky_plates/field_01_epoch2.png",
+      "delta_t_years": 37.7753,
+      "epoch1_scale_arcsec_per_px": 1.70152,
+      "epoch2_scale_arcsec_per_px": 1.00755,
+      "search_shift_range_arcsec": [
+        25.0,
+        220.0
+      ]
+    },
+    "field_02": {
+      "epoch1_image": "sky_plates/field_02_epoch1.png",
+      "epoch2_image": "sky_plates/field_02_epoch2.png",
+      "delta_t_years": 37.937,
+      "epoch1_scale_arcsec_per_px": 1.70267,
+      "epoch2_scale_arcsec_per_px": 1.00809,
+      "search_shift_range_arcsec": [
+        25.0,
+        220.0
+      ]
+    },
+    "field_03": {
+      "epoch1_image": "sky_plates/field_03_epoch1.png",
+      "epoch2_image": "sky_plates/field_03_epoch2.png",
+      "delta_t_years": 35.2658,
+      "epoch1_scale_arcsec_per_px": 1.70062,
+      "epoch2_scale_arcsec_per_px": 1.00828,
+      "search_shift_range_arcsec": [
+        25.0,
+        220.0
+      ]
+    },
+    "field_04": {
+      "epoch1_image": "sky_plates/field_04_epoch1.png",
+      "epoch2_image": "sky_plates/field_04_epoch2.png",
+      "delta_t_years": 40.7753,
+      "epoch1_scale_arcsec_per_px": 1.70014,
+      "epoch2_scale_arcsec_per_px": 1.00791,
+      "search_shift_range_arcsec": [
+        25.0,
+        220.0
+      ]
+    },
+    "field_05": {
+      "epoch1_image": "sky_plates/field_05_epoch1.png",
+      "epoch2_image": "sky_plates/field_05_epoch2.png",
+      "delta_t_years": 39.989,
+      "epoch1_scale_arcsec_per_px": 1.70136,
+      "epoch2_scale_arcsec_per_px": 1.00842,
+      "search_shift_range_arcsec": [
+        25.0,
+        220.0
+      ]
+    },
+    "field_06": {
+      "epoch1_image": "sky_plates/field_06_epoch1.png",
+      "epoch2_image": "sky_plates/field_06_epoch2.png",
+      "delta_t_years": 40.0137,
+      "epoch1_scale_arcsec_per_px": 1.70052,
+      "epoch2_scale_arcsec_per_px": 1.00766,
+      "search_shift_range_arcsec": [
+        25.0,
+        220.0
+      ]
+    },
+    "field_07": {
+      "epoch1_image": "sky_plates/field_07_epoch1.png",
+      "epoch2_image": "sky_plates/field_07_epoch2.png",
+      "delta_t_years": 41.8658,
+      "epoch1_scale_arcsec_per_px": 1.7005,
+      "epoch2_scale_arcsec_per_px": 1.00791,
+      "search_shift_range_arcsec": [
+        25.0,
+        220.0
+      ]
+    },
+    "field_08": {
+      "epoch1_image": "sky_plates/field_08_epoch1.png",
+      "epoch2_image": "sky_plates/field_08_epoch2.png",
+      "delta_t_years": 43.063,
+      "epoch1_scale_arcsec_per_px": 1.70202,
+      "epoch2_scale_arcsec_per_px": 1.00807,
+      "search_shift_range_arcsec": [
+        25.0,
+        220.0
+      ]
+    },
+    "field_09": {
+      "epoch1_image": "sky_plates/field_09_epoch1.png",
+      "epoch2_image": "sky_plates/field_09_epoch2.png",
+      "delta_t_years": 31.7781,
+      "epoch1_scale_arcsec_per_px": 1.7008,
+      "epoch2_scale_arcsec_per_px": 1.00834,
+      "search_shift_range_arcsec": [
+        25.0,
+        220.0
+      ]
+    },
+    "field_10": {
+      "epoch1_image": "sky_plates/field_10_epoch1.png",
+      "epoch2_image": "sky_plates/field_10_epoch2.png",
+      "delta_t_years": 34.6986,
+      "epoch1_scale_arcsec_per_px": 1.70047,
+      "epoch2_scale_arcsec_per_px": 1.00781,
+      "search_shift_range_arcsec": [
+        25.0,
+        220.0
+      ]
+    }
+  }
+}
