@@ -1,0 +1,6 @@
+Third-Party Data Attribution
+
+Source: A Systematically Designed Open-Access Dataset for Cross-Microscope Machine Learning Benchmarking in Complex Steel Microstructure Classification (2026).
+DOI: https://doi.org/10.5281/zenodo.19851246
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0).
+Modifications: Selected 6 reference and 16 distinct-specimen query 50x optical micrographs (256x256 lossless PNGs) spanning all three optical microscopes, and stripped all metadata.
