@@ -1,4 +1,4 @@
-You are performing blind micropaleontological taxonomic classification of **18 calcareous planktonic foraminifera microfossils** belonging to six morphologically cryptic globigeriniform paleoceanographic species anonymized as `species_A` through `species_F`. All micrographs are standardized to `320x320` RGB PNGs imaged on darkfield microscope backgrounds.
+You are performing blind micropaleontological taxonomic classification of **18 calcareous planktonic foraminifera microfossils** belonging to six morphologically cryptic globigeriniform paleoceanographic species anonymized as `species_A` through `species_F`. All micrographs are standardized to `320x320` RGB PNGs imaged on darkfield microscope backgrounds across arbitrary 3D specimen orientations (umbilical, spiral, and edge views).
 
 **Labeled Reference Specimens (`/workspace/references/`, 3 specimens per species):**
 - `species_A`: `/workspace/references/species_A_ref_1.png` through `species_A_ref_3.png`
@@ -11,7 +11,7 @@ You are performing blind micropaleontological taxonomic classification of **18 c
 **Blind Query Specimens (`/workspace/queries/`):**
 - `/workspace/queries/specimen_01.png` through `/workspace/queries/specimen_18.png` (class frequencies across the six species are unequal and not disclosed—evaluate each specimen independently).
 
-Examine diagnostic micro-morphological traits—coiling direction (sinistral vs. dextral), final-whorl chamber count and inflation, umbilical aperture arch and lip/bulla morphology, suture depression, and wall micro-perforation texture—across arbitrary orientations to assign each query specimen to its exact species code.
+Examine diagnostic 3D micro-morphological traits—chiral trochospiral coiling direction (sinistral vs. dextral), final-whorl chamber count and inflation, primary umbilical/extraumbilical aperture arch and lip/tooth/bulla morphology, supplementary spiral apertures, suture depression, and calcareous wall micro-perforation/cancellate pore texture—across arbitrary 3D orientations to assign each query specimen to its exact species code.
 
 Write your predictions as a UTF-8 JSON object to `/workspace/answer.json` with this exact schema (placeholder values shown):
 

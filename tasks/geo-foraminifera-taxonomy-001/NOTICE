@@ -1,6 +1,52 @@
 Third-Party Data Attribution
 
-Source: Endless Forams (>34,000 Modern Planktonic Foraminiferal Images, Hsiang et al., Paleoceanography and Paleoclimatology 34(7):1157-1177, 2019; Yale Peabody Museum & Natural History Museum, London), via Zenodo.
+Derived Dataset Source:
+Ross Marchant, Martin Tetard, Adnya Pratiwi, Michael Adebayo, and Thibault de Garidel-Thoron (2020),
+"Endless Foram, MD022508 and MD9712138 training datasets" (Endless_Forams_training_set.zip), Zenodo.
 DOI: https://doi.org/10.5281/zenodo.3996436
-License: Creative Commons Attribution 4.0 International (CC-BY-4.0).
-Modifications: Selected 18 reference and 18 blind query micrographs across six cryptic globigeriniform species standardized to 320x320 lossless RGB PNGs with all metadata stripped.
+
+Upstream Primary Corpus:
+Allison Y. Hsiang, Kaylea Brombacher, M. Claire Rillo, Maria J. Mleneck-Vautravers, Stephen Conn,
+Sanaa Lordsmith, Adriane Jentzen, Michael J. Henehan, Bärbel Hönisch, Pincelli M. Hull, et al. (2019),
+"Endless Forams: >34,000 Modern Planktonic Foraminiferal Images for Taxonomic Training and Automated
+Species Recognition Using Convolutional Neural Networks", Paleoceanography and Paleoclimatology 34(7):1157-1177.
+DOI: https://doi.org/10.1029/2019PA003612 (Yale Peabody Museum & Natural History Museum, London).
+
+Modifications:
+Selected 18 reference and 18 blind query darkfield micrographs across six unstained globigeriniform species
+(Neogloboquadrina pachyderma, N. incompta, N. dutertrei, Globigerinoides conglobatus, G. elongatus, and
+Globigerinita glutinata; excluding Globigerina bulloides and Globigerina falconensis), standardized to
+320x320 lossless RGB PNGs with all metadata stripped.
+
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+Canonical License URL: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Creative Commons Attribution 4.0 International Public License (Summary & Terms)
+==============================================================================
+By exercising the Licensed Rights (defined in the full Legal Code at
+https://creativecommons.org/licenses/by/4.0/legalcode), You accept and agree to be bound by the terms and
+conditions of this Creative Commons Attribution 4.0 International Public License ("Public License").
+
+1. License Grant: Subject to the terms and conditions of this Public License, the Licensor hereby grants You
+   a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to exercise the Licensed
+   Rights in the Licensed Material to:
+   (a) reproduce and Share the Licensed Material, in whole or in part; and
+   (b) produce, reproduce, and Share Adapted Material.
+
+2. Attribution (Section 3(a)): If You Share the Licensed Material (including in modified form), You must:
+   (a) retain identification of the creator(s) of the Licensed Material (Marchant et al., 2020; Hsiang et al.,
+       2019), a copyright notice, a notice that refers to this Public License, a notice that refers to the
+       disclaimer of warranties, and a URI or hyperlink to the Licensed Material to the extent reasonably
+       practicable;
+   (b) indicate if You modified the Licensed Material and retain an indication of any previous modifications;
+   (c) indicate the Licensed Material is licensed under this Public License, and include the text of, or the
+       URI or hyperlink to, this Public License (https://creativecommons.org/licenses/by/4.0/legalcode).
+
+3. No Additional Restrictions (Section 2(a)(5)(B)): You may not offer or impose any additional or different
+   terms or conditions on, or apply any Effective Technological Measures to, the Licensed Material if doing
+   so restricts exercise of the Licensed Rights by any recipient of the Licensed Material.
+
+4. Disclaimer of Warranties and Limitation of Liability (Section 5): Unless otherwise separately undertaken
+   by the Licensor, to the extent possible, the Licensor offers the Licensed Material as-is and as-available,
+   and makes no representations or warranties of any kind concerning the Licensed Material, whether express,
+   implied, statutory, or other.
