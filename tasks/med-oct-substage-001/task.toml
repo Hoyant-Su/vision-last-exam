@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/med-oct-substage-001"
+version = "0.1.0"
+description = "Blind fine-grained clinical staging and differential diagnosis of 16 distinct-patient macular Optical Coherence Tomography (OCT) B-scans across 11 ophthalmologist-verified retinal phenotypes without class-count disclosure."
+keywords = ["ophthalmology", "oct", "retinal-imaging", "clinical-diagnosis", "micro-perception", "maculopathy"]
+
+[agent]
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+
+[metadata]
+domain = "D02 Clinical Medicine"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+audio_removed = true
+image_count = 16
+image_resolution = "768x320"
+source_platform = "mendeley_octdl"
+source_id = "mendeley-sncdhf53xc-v4-octdl-substage-16"
+source_license = "CC-BY-4.0"
+reward_rule = "exact_match_16_of_16_diagnoses"
+face_policy = "strict_zero_face"

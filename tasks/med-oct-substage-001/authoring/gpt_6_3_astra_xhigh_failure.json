@@ -1,0 +1,23 @@
+{
+  "task_id": "med-oct-substage-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "airgapped": true,
+  "web_search": "disabled",
+  "elapsed_sec": 312.8,
+  "timed_out": false,
+  "command_executions": 28,
+  "usage": {
+    "input_tokens": 724376,
+    "cached_input_tokens": 677064,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 7844,
+    "reasoning_output_tokens": 4855
+  },
+  "has_answer_json": true,
+  "reward": 0,
+  "accuracy": 0.8125,
+  "correct": 13,
+  "total": 16,
+  "failure_attribution": "Under airgapped execution (web_search=disabled), GPT-6.3 Astra xhigh ran 28 local inspection commands over 312.8 s and produced a schema-valid answer.json, scoring 13/16 (81.25%, reward = 0) with 3 fine-grained clinical staging errors (scan_05 DME misclassified as ERM; scan_11 AMD_early overstaged as AMD_intermediate; scan_16 AMD_intermediate overstaged as AMD_late). Failure reflects clinical retinal micro-morphology perception limits rather than prompt ambiguity or timeouts."
+}

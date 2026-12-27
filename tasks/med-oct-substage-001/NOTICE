@@ -1,0 +1,6 @@
+Third-Party Data Attribution
+
+Source: OCTDL: Optical Coherence Tomography Dataset for Image-Based Deep Learning Methods (Kulyabin et al., Scientific Data 11, 365, 2024).
+DOI: https://doi.org/10.17632/sncdhf53xc.4
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0).
+Modifications: Selected 16 distinct-patient macular OCT B-scans across 11 verified diagnostic subcategories, standardized via aspect-preserving resize and black padding to 768x320 PNGs, and stripped all metadata.
