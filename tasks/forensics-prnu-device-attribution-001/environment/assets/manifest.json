@@ -1,0 +1,59 @@
+{
+  "crop_size_px": [
+    576,
+    576
+  ],
+  "sensor_alignment": "All reference and query crops come from identical native sensor pixel coordinates of 3264x2448 smartphones",
+  "reference_devices": {
+    "device_A": [
+      "images/refs/device_A_ref01.png",
+      "images/refs/device_A_ref02.png",
+      "images/refs/device_A_ref03.png",
+      "images/refs/device_A_ref04.png"
+    ],
+    "device_B": [
+      "images/refs/device_B_ref01.png",
+      "images/refs/device_B_ref02.png",
+      "images/refs/device_B_ref03.png",
+      "images/refs/device_B_ref04.png"
+    ],
+    "device_C": [
+      "images/refs/device_C_ref01.png",
+      "images/refs/device_C_ref02.png",
+      "images/refs/device_C_ref03.png",
+      "images/refs/device_C_ref04.png"
+    ],
+    "device_D": [
+      "images/refs/device_D_ref01.png",
+      "images/refs/device_D_ref02.png",
+      "images/refs/device_D_ref03.png",
+      "images/refs/device_D_ref04.png"
+    ],
+    "device_E": [
+      "images/refs/device_E_ref01.png",
+      "images/refs/device_E_ref02.png",
+      "images/refs/device_E_ref03.png",
+      "images/refs/device_E_ref04.png"
+    ],
+    "device_F": [
+      "images/refs/device_F_ref01.png",
+      "images/refs/device_F_ref02.png",
+      "images/refs/device_F_ref03.png",
+      "images/refs/device_F_ref04.png"
+    ]
+  },
+  "queries": {
+    "query_01": "images/queries/query_01.png",
+    "query_02": "images/queries/query_02.png",
+    "query_03": "images/queries/query_03.png",
+    "query_04": "images/queries/query_04.png",
+    "query_05": "images/queries/query_05.png",
+    "query_06": "images/queries/query_06.png",
+    "query_07": "images/queries/query_07.png",
+    "query_08": "images/queries/query_08.png",
+    "query_09": "images/queries/query_09.png",
+    "query_10": "images/queries/query_10.png",
+    "query_11": "images/queries/query_11.png",
+    "query_12": "images/queries/query_12.png"
+  }
+}

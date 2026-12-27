@@ -1,0 +1,114 @@
+{
+  "device_mapping": {
+    "D06_Apple_iPhone6": "device_A",
+    "D14_Apple_iPhone5c": "device_B",
+    "D18_Apple_iPhone5c": "device_C",
+    "D15_Apple_iPhone6": "device_D",
+    "D05_Apple_iPhone5c": "device_E",
+    "D29_Apple_iPhone5": "device_F"
+  },
+  "queries": [
+    {
+      "query_id": "query_01",
+      "device_label": "device_F",
+      "vision_device": "D29_Apple_iPhone5",
+      "source_file": "D29_Apple_iPhone5__nat__D29_I_nat_0002",
+      "true_pce": 160.84,
+      "best_other_pce": 5.06
+    },
+    {
+      "query_id": "query_02",
+      "device_label": "device_D",
+      "vision_device": "D15_Apple_iPhone6",
+      "source_file": "D15_Apple_iPhone6__nat__D15_I_nat_0002",
+      "true_pce": 582.07,
+      "best_other_pce": 6.4
+    },
+    {
+      "query_id": "query_03",
+      "device_label": "device_A",
+      "vision_device": "D06_Apple_iPhone6",
+      "source_file": "D06_Apple_iPhone6__nat__D06_I_nat_0004",
+      "true_pce": 349.88,
+      "best_other_pce": 0.61
+    },
+    {
+      "query_id": "query_04",
+      "device_label": "device_B",
+      "vision_device": "D14_Apple_iPhone5c",
+      "source_file": "D14_Apple_iPhone5c__nat__D14_I_nat_0002",
+      "true_pce": 521.22,
+      "best_other_pce": 8.24
+    },
+    {
+      "query_id": "query_05",
+      "device_label": "device_F",
+      "vision_device": "D29_Apple_iPhone5",
+      "source_file": "D29_Apple_iPhone5__nat__D29_I_nat_0001",
+      "true_pce": 146.52,
+      "best_other_pce": 6.01
+    },
+    {
+      "query_id": "query_06",
+      "device_label": "device_C",
+      "vision_device": "D18_Apple_iPhone5c",
+      "source_file": "D18_Apple_iPhone5c__nat__D18_I_nat_0004",
+      "true_pce": 177.01,
+      "best_other_pce": 8.95
+    },
+    {
+      "query_id": "query_07",
+      "device_label": "device_E",
+      "vision_device": "D05_Apple_iPhone5c",
+      "source_file": "D05_Apple_iPhone5c__nat__D05_I_nat_0004",
+      "true_pce": 156.15,
+      "best_other_pce": 8.27
+    },
+    {
+      "query_id": "query_08",
+      "device_label": "device_D",
+      "vision_device": "D15_Apple_iPhone6",
+      "source_file": "D15_Apple_iPhone6__nat__D15_I_nat_0003",
+      "true_pce": 450.5,
+      "best_other_pce": 10.42
+    },
+    {
+      "query_id": "query_09",
+      "device_label": "device_A",
+      "vision_device": "D06_Apple_iPhone6",
+      "source_file": "D06_Apple_iPhone6__nat__D06_I_nat_0002",
+      "true_pce": 619.35,
+      "best_other_pce": 3.83
+    },
+    {
+      "query_id": "query_10",
+      "device_label": "device_C",
+      "vision_device": "D18_Apple_iPhone5c",
+      "source_file": "D18_Apple_iPhone5c__nat__D18_I_nat_0001",
+      "true_pce": 927.23,
+      "best_other_pce": 0.48
+    },
+    {
+      "query_id": "query_11",
+      "device_label": "device_B",
+      "vision_device": "D14_Apple_iPhone5c",
+      "source_file": "D14_Apple_iPhone5c__nat__D14_I_nat_0004",
+      "true_pce": 270.67,
+      "best_other_pce": 8.97
+    },
+    {
+      "query_id": "query_12",
+      "device_label": "device_E",
+      "vision_device": "D05_Apple_iPhone5c",
+      "source_file": "D05_Apple_iPhone5c__nat__D05_I_nat_0005",
+      "true_pce": 55.04,
+      "best_other_pce": 2.16
+    }
+  ],
+  "crop_window": [
+    1024,
+    768,
+    576,
+    576
+  ]
+}

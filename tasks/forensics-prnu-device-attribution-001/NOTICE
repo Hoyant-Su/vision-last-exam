@@ -1,0 +1,8 @@
+Third-Party Data Attribution
+
+VISION Dataset (Video and Image Dataset for Source Identification)
+Authors: Dasara Shullani, Marco Fontani, Massimo Iuliani, Omar Al Shaya, Alessandro Piva
+Institution: CSP Lab, Department of Information Engineering, University of Florence (2017)
+Paper: EURASIP Journal on Information Security 2017:15 (doi:10.1186/s13635-017-0067-2)
+License: CC-BY-SA-4.0 (Creative Commons Attribution-ShareAlike 4.0 International)
+Modifications: Extracted EXIF-stripped, metadata-free 576x576 sensor-aligned PNG crops from flat-field and natural-scene photographs of six 3264x2448 devices (D05, D06, D14, D15, D18, D29).
