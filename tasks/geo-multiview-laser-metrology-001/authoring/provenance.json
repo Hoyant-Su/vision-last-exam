@@ -1,0 +1,135 @@
+{
+  "dataset": "ETH3D High-Resolution Multi-View Stereo Benchmark (undistorted DSLR photographs registered to terrestrial FARO Focus3D laser scans)",
+  "citation": "T. Schoeps, J. L. Schoenberger, S. Galliani, T. Sattler, K. Schindler, M. Pollefeys, and A. Geiger. A Multi-View Stereo Benchmark with High-Resolution Images and Multi-Camera Videos. CVPR 2017.",
+  "license": "CC-BY-NC-SA-4.0",
+  "sites": [
+    {
+      "site_id": "site_01",
+      "eth3d_scene": "facade",
+      "view0_original": "dslr_images_undistorted/DSC_0329.JPG",
+      "view1_original": "dslr_images_undistorted/DSC_0328.JPG",
+      "downsample_factor": 5,
+      "baseline_m": 0.88389,
+      "landmark_P_view0_uv": [
+        571,
+        283
+      ],
+      "landmark_Q_view0_uv": [
+        787,
+        667
+      ]
+    },
+    {
+      "site_id": "site_02",
+      "eth3d_scene": "delivery_area",
+      "view0_original": "dslr_images_undistorted/DSC_0687.JPG",
+      "view1_original": "dslr_images_undistorted/DSC_0686.JPG",
+      "downsample_factor": 5,
+      "baseline_m": 0.54053,
+      "landmark_P_view0_uv": [
+        909,
+        362
+      ],
+      "landmark_Q_view0_uv": [
+        983,
+        525
+      ]
+    },
+    {
+      "site_id": "site_03",
+      "eth3d_scene": "electro",
+      "view0_original": "dslr_images_undistorted/DSC_9267.JPG",
+      "view1_original": "dslr_images_undistorted/DSC_9266.JPG",
+      "downsample_factor": 5,
+      "baseline_m": 1.13645,
+      "landmark_P_view0_uv": [
+        809,
+        276
+      ],
+      "landmark_Q_view0_uv": [
+        1185,
+        211
+      ]
+    },
+    {
+      "site_id": "site_04",
+      "eth3d_scene": "terrace",
+      "view0_original": "dslr_images_undistorted/DSC_0278.JPG",
+      "view1_original": "dslr_images_undistorted/DSC_0279.JPG",
+      "downsample_factor": 5,
+      "baseline_m": 0.77946,
+      "landmark_P_view0_uv": [
+        295,
+        492
+      ],
+      "landmark_Q_view0_uv": [
+        585,
+        477
+      ]
+    },
+    {
+      "site_id": "site_05",
+      "eth3d_scene": "pipes",
+      "view0_original": "dslr_images_undistorted/DSC_0635.JPG",
+      "view1_original": "dslr_images_undistorted/DSC_0634.JPG",
+      "downsample_factor": 5,
+      "baseline_m": 0.57621,
+      "landmark_P_view0_uv": [
+        639,
+        457
+      ],
+      "landmark_Q_view0_uv": [
+        1013,
+        68
+      ]
+    },
+    {
+      "site_id": "site_06",
+      "eth3d_scene": "courtyard",
+      "view0_original": "dslr_images_undistorted/DSC_0315.JPG",
+      "view1_original": "dslr_images_undistorted/DSC_0314.JPG",
+      "downsample_factor": 5,
+      "baseline_m": 0.88317,
+      "landmark_P_view0_uv": [
+        1139,
+        517
+      ],
+      "landmark_Q_view0_uv": [
+        1149,
+        286
+      ]
+    },
+    {
+      "site_id": "site_07",
+      "eth3d_scene": "meadow",
+      "view0_original": "dslr_images_undistorted/DSC_6538.JPG",
+      "view1_original": "dslr_images_undistorted/DSC_6537.JPG",
+      "downsample_factor": 5,
+      "baseline_m": 2.37332,
+      "landmark_P_view0_uv": [
+        356,
+        466
+      ],
+      "landmark_Q_view0_uv": [
+        424,
+        579
+      ]
+    },
+    {
+      "site_id": "site_08",
+      "eth3d_scene": "kicker",
+      "view0_original": "dslr_images_undistorted/DSC_6519.JPG",
+      "view1_original": "dslr_images_undistorted/DSC_6492.JPG",
+      "downsample_factor": 5,
+      "baseline_m": 0.70949,
+      "landmark_P_view0_uv": [
+        418,
+        276
+      ],
+      "landmark_Q_view0_uv": [
+        950,
+        164
+      ]
+    }
+  ]
+}

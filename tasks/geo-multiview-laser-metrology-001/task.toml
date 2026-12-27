@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/geo-multiview-laser-metrology-001"
+version = "0.1.0"
+description = "Unposed wide-baseline two-view camera orientation recovery and metric 3D architectural metrology across 8 terrestrial laser-scanned ETH3D sites"
+keywords = ["vle", "superhuman-vision", "photogrammetry", "multi-view-geometry", "triangulation", "laser-metrology", "eth3d", "geo"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "eth3d"
+source_id = "ETH3D-8site-wide-baseline-metrology"
+source_license = "CC-BY-NC-SA-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 16
+image_resolution = "variable"
+reward_rule = "binary pass/fail {0, 1}: 1 iff mean relative rotation error <= 0.5 deg, every site rotation error <= 1.0 deg, overall MRE <= 2.5% across all 24 metric 3D distances (16 ranges and 8 spans), every single distance within 5.0% relative error, and Spearman rho >= 0.95 on ranges and >= 0.90 on spans"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

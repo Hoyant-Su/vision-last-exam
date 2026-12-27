@@ -1,0 +1,8 @@
+This task includes downsampled undistorted DSLR photographs and laser-registered metric ground truth derived from the ETH3D High-Resolution Multi-View Stereo Benchmark (courtyard, delivery_area, electro, facade, kicker, meadow, pipes, terrace):
+
+T. Schoeps, J. L. Schoenberger, S. Galliani, T. Sattler, K. Schindler, M. Pollefeys, and A. Geiger.
+"A Multi-View Stereo Benchmark with High-Resolution Images and Multi-Camera Videos."
+IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2017.
+https://www.eth3d.net/
+
+Licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC-BY-NC-SA-4.0).

@@ -1,0 +1,156 @@
+{
+  "sites": {
+    "site_01": {
+      "view0_image": "/workspace/views/site_01_view0.jpg",
+      "view1_image": "/workspace/views/site_01_view1.jpg",
+      "width": 1240,
+      "height": 826,
+      "fx": 683.146,
+      "fy": 682.778,
+      "cx": 622.736,
+      "cy": 411.728,
+      "baseline_m": 0.88389,
+      "landmark_P_view0": {
+        "u": 571,
+        "v": 283
+      },
+      "landmark_Q_view0": {
+        "u": 787,
+        "v": 667
+      }
+    },
+    "site_02": {
+      "view0_image": "/workspace/views/site_02_view0.jpg",
+      "view1_image": "/workspace/views/site_02_view1.jpg",
+      "width": 1241,
+      "height": 827,
+      "fx": 681.718,
+      "fy": 681.774,
+      "cx": 623.048,
+      "cy": 412.414,
+      "baseline_m": 0.54053,
+      "landmark_P_view0": {
+        "u": 909,
+        "v": 362
+      },
+      "landmark_Q_view0": {
+        "u": 983,
+        "v": 525
+      }
+    },
+    "site_03": {
+      "view0_image": "/workspace/views/site_03_view0.jpg",
+      "view1_image": "/workspace/views/site_03_view1.jpg",
+      "width": 1240,
+      "height": 826,
+      "fx": 681.836,
+      "fy": 681.768,
+      "cx": 622.61,
+      "cy": 412.856,
+      "baseline_m": 1.13645,
+      "landmark_P_view0": {
+        "u": 809,
+        "v": 276
+      },
+      "landmark_Q_view0": {
+        "u": 1185,
+        "v": 211
+      }
+    },
+    "site_04": {
+      "view0_image": "/workspace/views/site_04_view0.jpg",
+      "view1_image": "/workspace/views/site_04_view1.jpg",
+      "width": 1241,
+      "height": 826,
+      "fx": 682.136,
+      "fy": 681.928,
+      "cx": 622.738,
+      "cy": 412.346,
+      "baseline_m": 0.77946,
+      "landmark_P_view0": {
+        "u": 295,
+        "v": 492
+      },
+      "landmark_Q_view0": {
+        "u": 585,
+        "v": 477
+      }
+    },
+    "site_05": {
+      "view0_image": "/workspace/views/site_05_view0.jpg",
+      "view1_image": "/workspace/views/site_05_view1.jpg",
+      "width": 1244,
+      "height": 828,
+      "fx": 686.054,
+      "fy": 685.846,
+      "cx": 623.44,
+      "cy": 411.15,
+      "baseline_m": 0.57621,
+      "landmark_P_view0": {
+        "u": 639,
+        "v": 457
+      },
+      "landmark_Q_view0": {
+        "u": 1013,
+        "v": 68
+      }
+    },
+    "site_06": {
+      "view0_image": "/workspace/views/site_06_view0.jpg",
+      "view1_image": "/workspace/views/site_06_view1.jpg",
+      "width": 1241,
+      "height": 827,
+      "fx": 681.916,
+      "fy": 681.888,
+      "cx": 622.632,
+      "cy": 412.546,
+      "baseline_m": 0.88317,
+      "landmark_P_view0": {
+        "u": 1139,
+        "v": 517
+      },
+      "landmark_Q_view0": {
+        "u": 1149,
+        "v": 286
+      }
+    },
+    "site_07": {
+      "view0_image": "/workspace/views/site_07_view0.jpg",
+      "view1_image": "/workspace/views/site_07_view1.jpg",
+      "width": 1240,
+      "height": 827,
+      "fx": 681.358,
+      "fy": 680.914,
+      "cx": 623.158,
+      "cy": 412.772,
+      "baseline_m": 2.37332,
+      "landmark_P_view0": {
+        "u": 356,
+        "v": 466
+      },
+      "landmark_Q_view0": {
+        "u": 424,
+        "v": 579
+      }
+    },
+    "site_08": {
+      "view0_image": "/workspace/views/site_08_view0.jpg",
+      "view1_image": "/workspace/views/site_08_view1.jpg",
+      "width": 1242,
+      "height": 827,
+      "fx": 682.068,
+      "fy": 681.996,
+      "cx": 623.866,
+      "cy": 413.014,
+      "baseline_m": 0.70949,
+      "landmark_P_view0": {
+        "u": 418,
+        "v": 276
+      },
+      "landmark_Q_view0": {
+        "u": 950,
+        "v": 164
+      }
+    }
+  }
+}
