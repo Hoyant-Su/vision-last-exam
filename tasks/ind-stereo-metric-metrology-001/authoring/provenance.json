@@ -1,0 +1,167 @@
+{
+  "dataset": "Middlebury Stereo Datasets 2014 (perfect rectified pairs with structured-light ground truth)",
+  "citation": "Scharstein, Hirschmueller, Kitajima, Krathwohl, Nesic, Wang, Westling. High-Resolution Stereo Datasets with Subpixel-Accurate Ground Truth. GCPR 2014.",
+  "license": "CC-BY-4.0",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "middlebury_scene": "Pipes",
+      "source_url": "https://vision.middlebury.edu/stereo/data/scenes2014/datasets/Pipes-perfect/",
+      "downsample_factor": 3,
+      "landmark_A_uv": [
+        369,
+        45
+      ],
+      "landmark_B_uv": [
+        585,
+        501
+      ],
+      "gt_disparity_A_px": 32.875,
+      "gt_disparity_B_px": 55.7263
+    },
+    {
+      "scene_id": "scene_02",
+      "middlebury_scene": "Motorcycle",
+      "source_url": "https://vision.middlebury.edu/stereo/data/scenes2014/datasets/Motorcycle-perfect/",
+      "downsample_factor": 3,
+      "landmark_A_uv": [
+        393,
+        81
+      ],
+      "landmark_B_uv": [
+        549,
+        273
+      ],
+      "gt_disparity_A_px": 17.1942,
+      "gt_disparity_B_px": 71.0468
+    },
+    {
+      "scene_id": "scene_03",
+      "middlebury_scene": "Shopvac",
+      "source_url": "https://vision.middlebury.edu/stereo/data/scenes2014/datasets/Shopvac-perfect/",
+      "downsample_factor": 3,
+      "landmark_A_uv": [
+        141,
+        93
+      ],
+      "landmark_B_uv": [
+        693,
+        177
+      ],
+      "gt_disparity_A_px": 101.1919,
+      "gt_disparity_B_px": 15.0865
+    },
+    {
+      "scene_id": "scene_04",
+      "middlebury_scene": "Bicycle1",
+      "source_url": "https://vision.middlebury.edu/stereo/data/scenes2014/datasets/Bicycle1-perfect/",
+      "downsample_factor": 3,
+      "landmark_A_uv": [
+        69,
+        453
+      ],
+      "landmark_B_uv": [
+        501,
+        201
+      ],
+      "gt_disparity_A_px": 21.3053,
+      "gt_disparity_B_px": 41.9787
+    },
+    {
+      "scene_id": "scene_05",
+      "middlebury_scene": "Jadeplant",
+      "source_url": "https://vision.middlebury.edu/stereo/data/scenes2014/datasets/Jadeplant-perfect/",
+      "downsample_factor": 3,
+      "landmark_A_uv": [
+        537,
+        609
+      ],
+      "landmark_B_uv": [
+        801,
+        177
+      ],
+      "gt_disparity_A_px": 187.0723,
+      "gt_disparity_B_px": 72.8479
+    },
+    {
+      "scene_id": "scene_06",
+      "middlebury_scene": "Storage",
+      "source_url": "https://vision.middlebury.edu/stereo/data/scenes2014/datasets/Storage-perfect/",
+      "downsample_factor": 3,
+      "landmark_A_uv": [
+        297,
+        513
+      ],
+      "landmark_B_uv": [
+        801,
+        249
+      ],
+      "gt_disparity_A_px": 107.4814,
+      "gt_disparity_B_px": 27.3291
+    },
+    {
+      "scene_id": "scene_07",
+      "middlebury_scene": "Backpack",
+      "source_url": "https://vision.middlebury.edu/stereo/data/scenes2014/datasets/Backpack-perfect/",
+      "downsample_factor": 3,
+      "landmark_A_uv": [
+        417,
+        297
+      ],
+      "landmark_B_uv": [
+        657,
+        105
+      ],
+      "gt_disparity_A_px": 61.3064,
+      "gt_disparity_B_px": 23.7506
+    },
+    {
+      "scene_id": "scene_08",
+      "middlebury_scene": "Adirondack",
+      "source_url": "https://vision.middlebury.edu/stereo/data/scenes2014/datasets/Adirondack-perfect/",
+      "downsample_factor": 3,
+      "landmark_A_uv": [
+        165,
+        333
+      ],
+      "landmark_B_uv": [
+        657,
+        69
+      ],
+      "gt_disparity_A_px": 47.2658,
+      "gt_disparity_B_px": 17.9421
+    },
+    {
+      "scene_id": "scene_09",
+      "middlebury_scene": "Cable",
+      "source_url": "https://vision.middlebury.edu/stereo/data/scenes2014/datasets/Cable-perfect/",
+      "downsample_factor": 3,
+      "landmark_A_uv": [
+        429,
+        261
+      ],
+      "landmark_B_uv": [
+        561,
+        513
+      ],
+      "gt_disparity_A_px": 30.8512,
+      "gt_disparity_B_px": 102.1463
+    },
+    {
+      "scene_id": "scene_10",
+      "middlebury_scene": "Piano",
+      "source_url": "https://vision.middlebury.edu/stereo/data/scenes2014/datasets/Piano-perfect/",
+      "downsample_factor": 3,
+      "landmark_A_uv": [
+        129,
+        153
+      ],
+      "landmark_B_uv": [
+        585,
+        297
+      ],
+      "gt_disparity_A_px": 38.5279,
+      "gt_disparity_B_px": 20.4667
+    }
+  ]
+}

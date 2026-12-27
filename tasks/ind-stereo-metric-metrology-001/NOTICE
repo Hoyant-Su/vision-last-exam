@@ -1,0 +1,8 @@
+This task includes downsampled rectified stereo photographs derived from the Middlebury Stereo Datasets 2014:
+
+D. Scharstein, H. Hirschmueller, Y. Kitajima, G. Krathwohl, N. Nesic, X. Wang, and P. Westling.
+"High-Resolution Stereo Datasets with Subpixel-Accurate Ground Truth."
+German Conference on Pattern Recognition (GCPR), 2014.
+https://vision.middlebury.edu/stereo/data/scenes2014/
+
+Licensed under Creative Commons Attribution 4.0 International (CC-BY-4.0).

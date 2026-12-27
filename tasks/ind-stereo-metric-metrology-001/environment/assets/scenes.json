@@ -1,0 +1,224 @@
+{
+  "scenes": {
+    "scene_01": {
+      "left_image": "/workspace/stereo_pairs/scene_01_left.jpg",
+      "right_image": "/workspace/stereo_pairs/scene_01_right.jpg",
+      "width": 986,
+      "height": 641,
+      "fx": 1322.7657,
+      "fy": 1322.7657,
+      "cx0": 395.975,
+      "cy0": 326.219,
+      "cx1": 421.7133,
+      "doffs": 25.7383,
+      "baseline_mm": 236.922,
+      "max_disparity_hint": 100,
+      "landmark_A": {
+        "u": 369,
+        "v": 45
+      },
+      "landmark_B": {
+        "u": 585,
+        "v": 501
+      }
+    },
+    "scene_02": {
+      "left_image": "/workspace/stereo_pairs/scene_02_left.jpg",
+      "right_image": "/workspace/stereo_pairs/scene_02_right.jpg",
+      "width": 988,
+      "height": 666,
+      "fx": 1326.637,
+      "fy": 1326.637,
+      "cx0": 414.5907,
+      "cy0": 339.5023,
+      "cx1": 456.0383,
+      "doffs": 41.4477,
+      "baseline_mm": 193.001,
+      "max_disparity_hint": 90,
+      "landmark_A": {
+        "u": 393,
+        "v": 81
+      },
+      "landmark_B": {
+        "u": 549,
+        "v": 273
+      }
+    },
+    "scene_03": {
+      "left_image": "/workspace/stereo_pairs/scene_03_left.jpg",
+      "right_image": "/workspace/stereo_pairs/scene_03_right.jpg",
+      "width": 785,
+      "height": 665,
+      "fx": 2414.251,
+      "fy": 2414.251,
+      "cx0": 359.5127,
+      "cy0": 339.282,
+      "cx1": 529.2883,
+      "doffs": 169.7757,
+      "baseline_mm": 379.965,
+      "max_disparity_hint": 370,
+      "landmark_A": {
+        "u": 141,
+        "v": 93
+      },
+      "landmark_B": {
+        "u": 693,
+        "v": 177
+      }
+    },
+    "scene_04": {
+      "left_image": "/workspace/stereo_pairs/scene_04_left.jpg",
+      "right_image": "/workspace/stereo_pairs/scene_04_right.jpg",
+      "width": 996,
+      "height": 669,
+      "fx": 1766.4377,
+      "fy": 1766.4377,
+      "cx0": 420.9393,
+      "cy0": 325.5877,
+      "cx1": 479.0013,
+      "doffs": 58.062,
+      "baseline_mm": 177.288,
+      "max_disparity_hint": 60,
+      "landmark_A": {
+        "u": 69,
+        "v": 453
+      },
+      "landmark_B": {
+        "u": 501,
+        "v": 201
+      }
+    },
+    "scene_05": {
+      "left_image": "/workspace/stereo_pairs/scene_05_left.jpg",
+      "right_image": "/workspace/stereo_pairs/scene_05_right.jpg",
+      "width": 877,
+      "height": 662,
+      "fx": 2438.4127,
+      "fy": 2438.4127,
+      "cx0": 332.185,
+      "cy0": 326.5847,
+      "cx1": 601.9167,
+      "doffs": 269.7317,
+      "baseline_mm": 380.135,
+      "max_disparity_hint": 214,
+      "landmark_A": {
+        "u": 537,
+        "v": 609
+      },
+      "landmark_B": {
+        "u": 801,
+        "v": 177
+      }
+    },
+    "scene_06": {
+      "left_image": "/workspace/stereo_pairs/scene_06_left.jpg",
+      "right_image": "/workspace/stereo_pairs/scene_06_right.jpg",
+      "width": 924,
+      "height": 660,
+      "fx": 1470.7157,
+      "fy": 1470.7157,
+      "cx0": 427.5937,
+      "cy0": 331.2313,
+      "cx1": 468.658,
+      "doffs": 41.0643,
+      "baseline_mm": 144.174,
+      "max_disparity_hint": 217,
+      "landmark_A": {
+        "u": 297,
+        "v": 513
+      },
+      "landmark_B": {
+        "u": 801,
+        "v": 249
+      }
+    },
+    "scene_07": {
+      "left_image": "/workspace/stereo_pairs/scene_07_left.jpg",
+      "right_image": "/workspace/stereo_pairs/scene_07_right.jpg",
+      "width": 980,
+      "height": 672,
+      "fx": 2396.749,
+      "fy": 2396.749,
+      "cx0": 344.8377,
+      "cy0": 314.732,
+      "cx1": 459.012,
+      "doffs": 114.1743,
+      "baseline_mm": 174.945,
+      "max_disparity_hint": 87,
+      "landmark_A": {
+        "u": 417,
+        "v": 297
+      },
+      "landmark_B": {
+        "u": 657,
+        "v": 105
+      }
+    },
+    "scene_08": {
+      "left_image": "/workspace/stereo_pairs/scene_08_left.jpg",
+      "right_image": "/workspace/stereo_pairs/scene_08_right.jpg",
+      "width": 960,
+      "height": 662,
+      "fx": 1387.0737,
+      "fy": 1387.0737,
+      "cx0": 481.5257,
+      "cy0": 327.8953,
+      "cx1": 551.212,
+      "doffs": 69.6863,
+      "baseline_mm": 176.252,
+      "max_disparity_hint": 94,
+      "landmark_A": {
+        "u": 165,
+        "v": 333
+      },
+      "landmark_B": {
+        "u": 657,
+        "v": 69
+      }
+    },
+    "scene_09": {
+      "left_image": "/workspace/stereo_pairs/scene_09_left.jpg",
+      "right_image": "/workspace/stereo_pairs/scene_09_right.jpg",
+      "width": 932,
+      "height": 661,
+      "fx": 2112.8233,
+      "fy": 2112.8233,
+      "cx0": 344.8917,
+      "cy0": 319.691,
+      "cx1": 504.7213,
+      "doffs": 159.8297,
+      "baseline_mm": 171.548,
+      "max_disparity_hint": 130,
+      "landmark_A": {
+        "u": 429,
+        "v": 261
+      },
+      "landmark_B": {
+        "u": 561,
+        "v": 513
+      }
+    },
+    "scene_10": {
+      "left_image": "/workspace/stereo_pairs/scene_10_left.jpg",
+      "right_image": "/workspace/stereo_pairs/scene_10_right.jpg",
+      "width": 940,
+      "height": 640,
+      "fx": 942.057,
+      "fy": 942.057,
+      "cx0": 430.4,
+      "cy0": 321.602,
+      "cx1": 471.6567,
+      "doffs": 41.2567,
+      "baseline_mm": 178.089,
+      "max_disparity_hint": 87,
+      "landmark_A": {
+        "u": 129,
+        "v": 153
+      },
+      "landmark_B": {
+        "u": 585,
+        "v": 297
+      }
+    }
+  }
+}

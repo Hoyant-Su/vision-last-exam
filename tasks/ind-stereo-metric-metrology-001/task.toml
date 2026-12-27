@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/ind-stereo-metric-metrology-001"
+version = "0.1.0"
+description = "Calibrated shifted-principal-point stereo disparity decoding and 3D metric surface metrology across 10 real structured-light scanned scenes"
+keywords = ["vle", "superhuman-vision", "stereo-vision", "metric-metrology", "3d-geometry", "industrial", "ind"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "middlebury_stereo"
+source_id = "scenes2014-perfect-10scene-metrology"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 20
+image_resolution = "variable"
+reward_rule = "binary pass/fail {0, 1}: 1 iff overall MRE <= 1.5% across all 30 measurements (20 landmark depths and 10 pairwise 3D Euclidean distances), every single measurement has relative error <= 3.0%, and Spearman rank correlation >= 0.95 on both depths and 3D distances"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

@@ -1,0 +1,54 @@
+{
+  "scenes": {
+    "scene_01": {
+      "depth_A_mm": 5346.78,
+      "depth_B_mm": 3846.98,
+      "distance_AB_mm": 2321.53
+    },
+    "scene_02": {
+      "depth_A_mm": 4366.2,
+      "depth_B_mm": 2276.04,
+      "distance_AB_mm": 2236.62
+    },
+    "scene_03": {
+      "depth_A_mm": 3385.39,
+      "depth_B_mm": 4962.24,
+      "distance_AB_mm": 1862.9
+    },
+    "scene_04": {
+      "depth_A_mm": 3945.81,
+      "depth_B_mm": 3130.41,
+      "distance_AB_mm": 1334.75
+    },
+    "scene_05": {
+      "depth_A_mm": 2029.15,
+      "depth_B_mm": 2705.72,
+      "distance_AB_mm": 860.75
+    },
+    "scene_06": {
+      "depth_A_mm": 1427.43,
+      "depth_B_mm": 3100.29,
+      "distance_AB_mm": 1938.03
+    },
+    "scene_07": {
+      "depth_A_mm": 2389.43,
+      "depth_B_mm": 3040.06,
+      "distance_AB_mm": 768.09
+    },
+    "scene_08": {
+      "depth_A_mm": 2090.38,
+      "depth_B_mm": 2789.9,
+      "distance_AB_mm": 1207.22
+    },
+    "scene_09": {
+      "depth_A_mm": 1900.82,
+      "depth_B_mm": 1383.53,
+      "distance_AB_mm": 551.46
+    },
+    "scene_10": {
+      "depth_A_mm": 2102.79,
+      "depth_B_mm": 2718.09,
+      "distance_AB_mm": 1312.87
+    }
+  }
+}
