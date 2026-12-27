@@ -1,0 +1,6 @@
+Third-Party Data Attribution
+
+Source: ICDAR 2026 FalsID Competition on Falsification and Imitation Detection: Dataset (Torquato Tasso corpus).
+DOI: https://doi.org/10.5281/zenodo.20697768
+License: Creative Commons Attribution 4.0 International (CC-BY-4.0).
+Modifications: Extracted central handwritten text-block crops (640x640 grayscale PNGs), contrast-normalized to remove repository tint and borders, and stripped all metadata and catalog markings.

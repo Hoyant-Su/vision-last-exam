@@ -1,0 +1,23 @@
+{
+  "task_id": "forensics-manuscript-forgery-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "airgapped": true,
+  "web_search": "disabled",
+  "elapsed_sec": 438.7,
+  "timed_out": false,
+  "command_executions": 70,
+  "usage": {
+    "input_tokens": 1251145,
+    "cached_input_tokens": 1173417,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 10968,
+    "reasoning_output_tokens": 6038
+  },
+  "has_answer_json": true,
+  "reward": 0,
+  "accuracy": 0.6875,
+  "correct": 11,
+  "total": 16,
+  "failure_attribution": "Under airgapped execution (web_search=disabled), GPT-6.3 Astra xhigh ran 70 local analysis commands over 438.7 s and produced a schema-valid answer.json, scoring 11/16 (68.75%, reward = 0) with 5 genuine paleographic misattributions (plates 06, 09, 12, 13, 15). Failure stems from micro-allographic handwriting similarity between authentic autographs and skilled historical imitations, not prompt ambiguity or timeouts."
+}
