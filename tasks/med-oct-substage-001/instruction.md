@@ -1,10 +1,10 @@
 You are performing blind fine-grained clinical staging and differential diagnosis of **16 anonymized macular Optical Coherence Tomography (OCT) cross-sectional B-scans** in `/workspace/scans/`:
-- `/workspace/scans/scan_01.png` through `/workspace/scans/scan_16.png` (all standardized to `768x320` grayscale-RGB PNGs with black padding).
+- `/workspace/scans/scan_01.png` through `/workspace/scans/scan_16.png` (all standardized to `768x320` grayscale-RGB PNGs via aspect-ratio-preserving scaling with uniform black top/bottom padding; no calibrated pixel-to-micron scale bar is provided, so staging relies on scale-invariant retinal layer morphology and relative proportions).
 
-Each scan comes from a distinct patient and belongs to exactly one of the following **11 ophthalmologist-verified clinical diagnostic categories** (class frequencies are unequal and not disclosed; evaluate each scan independently):
-- `"AMD_early"` — Early Age-Related Macular Degeneration (small drusen `< 63 um` beneath the RPE without geographic atrophy or neovascular fluid)
-- `"AMD_intermediate"` — Intermediate Age-Related Macular Degeneration (medium-to-large drusen and/or RPE pigmentary/contour changes without late CNV or GA)
-- `"AMD_late"` — Late Age-Related Macular Degeneration (choroidal neovascularization with subretinal/intraretinal fluid, fibrovascular PED, or geographic atrophy)
+Each scan comes from a distinct patient and belongs to exactly one of the following **11 ophthalmologist-verified OCTDL clinical diagnostic categories** (class frequencies are unequal and not disclosed; evaluate each scan independently):
+- `"AMD_early"` — Early Age-Related Macular Degeneration (discrete sub-RPE drusen deposits beneath a continuous RPE layer without pigment epithelial detachment, double-layer neovascular elevation, geographic atrophy, or exudative fluid)
+- `"AMD_intermediate"` — Intermediate Age-Related Macular Degeneration (focal RPE elevation, drusenoid/non-exudative pigment epithelial detachment, or double-layer RPE-Bruch's separation with suspected non-exudative macular neovascularization, without overt intraretinal cystoid fluid, subretinal fluid, or geographic atrophy)
+- `"AMD_late"` — Late Age-Related Macular Degeneration (overt exudative macular neovascularization with active subretinal fluid, intraretinal cystoid fluid, or hyperreflective fibrovascular CNV complex, or geographic atrophy)
 - `"DME"` — Diabetic Macular Edema (diffuse intraretinal thickening, diabetic cystoid spaces, and hyperreflective hard exudates)
 - `"ERM"` — Epiretinal Membrane (hyperreflective pre-retinal membrane along the inner limiting membrane with inner-retinal surface wrinkling)
 - `"NO"` — Normal Retina (intact foveal contour and preserved retinal lamination without macular pathology)
