@@ -1,0 +1,120 @@
+{
+  "source_platform": "huggingface",
+  "source_id": "timm/eurosat-rgb:test",
+  "source_license": "MIT",
+  "solvability_reason": "Each Sentinel-2 optical tile preserves distinct parcel geometry, periodic row-crop and orchard striping, heterogeneous scrubland texture, and meadow homogeneity separating annual crop, herbaceous vegetation, pasture, and permanent crop. Cross-referencing all 15 blind tiles against three labeled reference tiles per class yields deterministic ground truth with random-guess chance 9.3e-10.",
+  "manifest": {
+    "references": {
+      "biome_A_ref_1.png": {
+        "label": "biome_A",
+        "orig": "test_0000.parquet_r1372_AnnualCrop"
+      },
+      "biome_A_ref_2.png": {
+        "label": "biome_A",
+        "orig": "test_0000.parquet_r2382_AnnualCrop"
+      },
+      "biome_A_ref_3.png": {
+        "label": "biome_A",
+        "orig": "test_0000.parquet_r4064_AnnualCrop"
+      },
+      "biome_B_ref_1.png": {
+        "label": "biome_B",
+        "orig": "test_0000.parquet_r3464_HerbaceousVegetation"
+      },
+      "biome_B_ref_2.png": {
+        "label": "biome_B",
+        "orig": "test_0000.parquet_r3192_HerbaceousVegetation"
+      },
+      "biome_B_ref_3.png": {
+        "label": "biome_B",
+        "orig": "test_0000.parquet_r420_HerbaceousVegetation"
+      },
+      "biome_C_ref_1.png": {
+        "label": "biome_C",
+        "orig": "test_0000.parquet_r2949_Pasture"
+      },
+      "biome_C_ref_2.png": {
+        "label": "biome_C",
+        "orig": "test_0000.parquet_r1413_Pasture"
+      },
+      "biome_C_ref_3.png": {
+        "label": "biome_C",
+        "orig": "test_0000.parquet_r4983_Pasture"
+      },
+      "biome_D_ref_1.png": {
+        "label": "biome_D",
+        "orig": "test_0000.parquet_r4672_PermanentCrop"
+      },
+      "biome_D_ref_2.png": {
+        "label": "biome_D",
+        "orig": "test_0000.parquet_r3624_PermanentCrop"
+      },
+      "biome_D_ref_3.png": {
+        "label": "biome_D",
+        "orig": "test_0000.parquet_r287_PermanentCrop"
+      }
+    },
+    "queries": {
+      "tile_01": {
+        "label": "biome_C",
+        "orig": "test_0000.parquet_r429_Pasture"
+      },
+      "tile_02": {
+        "label": "biome_D",
+        "orig": "test_0000.parquet_r3130_PermanentCrop"
+      },
+      "tile_03": {
+        "label": "biome_B",
+        "orig": "test_0000.parquet_r1177_HerbaceousVegetation"
+      },
+      "tile_04": {
+        "label": "biome_B",
+        "orig": "test_0000.parquet_r3291_HerbaceousVegetation"
+      },
+      "tile_05": {
+        "label": "biome_B",
+        "orig": "test_0000.parquet_r453_HerbaceousVegetation"
+      },
+      "tile_06": {
+        "label": "biome_D",
+        "orig": "test_0000.parquet_r5355_PermanentCrop"
+      },
+      "tile_07": {
+        "label": "biome_C",
+        "orig": "test_0000.parquet_r2620_Pasture"
+      },
+      "tile_08": {
+        "label": "biome_B",
+        "orig": "test_0000.parquet_r4585_HerbaceousVegetation"
+      },
+      "tile_09": {
+        "label": "biome_B",
+        "orig": "test_0000.parquet_r3055_HerbaceousVegetation"
+      },
+      "tile_10": {
+        "label": "biome_A",
+        "orig": "test_0000.parquet_r1496_AnnualCrop"
+      },
+      "tile_11": {
+        "label": "biome_D",
+        "orig": "test_0000.parquet_r1595_PermanentCrop"
+      },
+      "tile_12": {
+        "label": "biome_D",
+        "orig": "test_0000.parquet_r5338_PermanentCrop"
+      },
+      "tile_13": {
+        "label": "biome_A",
+        "orig": "test_0000.parquet_r4792_AnnualCrop"
+      },
+      "tile_14": {
+        "label": "biome_C",
+        "orig": "test_0000.parquet_r2476_Pasture"
+      },
+      "tile_15": {
+        "label": "biome_A",
+        "orig": "test_0000.parquet_r1365_AnnualCrop"
+      }
+    }
+  }
+}

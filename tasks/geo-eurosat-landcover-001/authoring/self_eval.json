@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "medium",
+  "harness": "codex-cli",
+  "date_utc": "2026-12-28T14:36:01Z",
+  "blind_isolation": true,
+  "status": "completed",
+  "exit_code": 0,
+  "elapsed_sec": 71.7,
+  "answer_file_written": true,
+  "reward": 0,
+  "item_accuracy": "13/15"
+}

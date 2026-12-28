@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/geo-eurosat-landcover-001"
+version = "0.1.0"
+description = "Blind Sentinel-2 optical satellite land-cover classification across 15 tiles separating visually overlapping agricultural and vegetative classes (annual crop, herbaceous vegetation, pasture, permanent crop) without disclosing query class frequencies."
+keywords = ["remote-sensing", "sentinel-2", "land-cover", "earth-observation", "micro-perception"]
+
+[agent]
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+
+[metadata]
+domain = "D05 Civil & Earth Sciences"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+audio_removed = true
+image_count = 27
+image_resolution = "512x512"
+source_platform = "huggingface"
+source_id = "timm/eurosat-rgb:test"
+source_license = "MIT"
+reward_rule = "exact_match_15_of_15"
+face_policy = "strict_zero_face"
