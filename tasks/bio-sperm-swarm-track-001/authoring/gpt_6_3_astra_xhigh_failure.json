@@ -1,0 +1,176 @@
+{
+  "task_id": "bio-sperm-swarm-track-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "web_search": "disabled",
+  "run_date_utc": "2026-12-28",
+  "duration_sec": 715,
+  "tool_commands_executed": 63,
+  "usage": {
+    "input_tokens": 6600211,
+    "cached_input_tokens": 6443570,
+    "output_tokens": 11278,
+    "reasoning_output_tokens": 4704
+  },
+  "valid_format": true,
+  "reward": 0,
+  "passed": false,
+  "correct": 6,
+  "total": 8,
+  "tol_px": 20.0,
+  "mean_err_px": 129.869,
+  "max_err_px": 747.826,
+  "submitted_answer": {
+    "final_positions": {
+      "S01": {
+        "x": 631.3,
+        "y": 416.3
+      },
+      "S02": {
+        "x": 1099.3,
+        "y": 574.7
+      },
+      "S03": {
+        "x": 1067.0,
+        "y": 228.3
+      },
+      "S04": {
+        "x": 313.5,
+        "y": 677.3
+      },
+      "S05": {
+        "x": 537.3,
+        "y": 526.2
+      },
+      "S06": {
+        "x": 803.7,
+        "y": 907.6
+      },
+      "S07": {
+        "x": 721.0,
+        "y": 390.8
+      },
+      "S08": {
+        "x": 899.1,
+        "y": 236.8
+      }
+    }
+  },
+  "per_target": {
+    "S01": {
+      "pred": [
+        631.3,
+        416.3
+      ],
+      "gt": [
+        628.5,
+        416.0
+      ],
+      "err_px": 2.816,
+      "within_tol": true
+    },
+    "S02": {
+      "pred": [
+        1099.3,
+        574.7
+      ],
+      "gt": [
+        1277.5,
+        372.5
+      ],
+      "err_px": 269.518,
+      "within_tol": false
+    },
+    "S03": {
+      "pred": [
+        1067.0,
+        228.3
+      ],
+      "gt": [
+        1065.8,
+        225.0
+      ],
+      "err_px": 3.511,
+      "within_tol": true
+    },
+    "S04": {
+      "pred": [
+        313.5,
+        677.3
+      ],
+      "gt": [
+        865.7,
+        173.0
+      ],
+      "err_px": 747.826,
+      "within_tol": false
+    },
+    "S05": {
+      "pred": [
+        537.3,
+        526.2
+      ],
+      "gt": [
+        537.4,
+        524.5
+      ],
+      "err_px": 1.703,
+      "within_tol": true
+    },
+    "S06": {
+      "pred": [
+        803.7,
+        907.6
+      ],
+      "gt": [
+        806.1,
+        908.5
+      ],
+      "err_px": 2.563,
+      "within_tol": true
+    },
+    "S07": {
+      "pred": [
+        721.0,
+        390.8
+      ],
+      "gt": [
+        728.1,
+        390.5
+      ],
+      "err_px": 7.106,
+      "within_tol": true
+    },
+    "S08": {
+      "pred": [
+        899.1,
+        236.8
+      ],
+      "gt": [
+        895.2,
+        237.0
+      ],
+      "err_px": 3.905,
+      "within_tol": true
+    }
+  },
+  "classical_cv_baselines": {
+    "global_blob_kalman_hungarian_60fps": {
+      "correct": 1,
+      "total": 8,
+      "reward": 0
+    },
+    "local_ncc_template_velocity_60fps": {
+      "correct": 0,
+      "total": 8,
+      "reward": 0
+    },
+    "static_frame0_start_positions": {
+      "correct": 0,
+      "total": 8,
+      "mean_err_px": 311.801,
+      "reward": 0
+    }
+  },
+  "failure_attribution": "The model produced valid JSON and tracked 6 of 8 targets accurately within 1.7 to 7.1 px by combining custom Python scripts with zoomed multi-frame visual inspection strips, confirming clean coordinate conventions and frame-by-frame visual traceability. However, it suffered two severe identity swaps during dense multi-cell collisions among the 158 identical swimming sperm heads: S02 drifted to (1099.3, 574.7) vs ground truth (1277.5, 372.5) with 269.5 px error, and S04 drifted to (313.5, 677.3) vs ground truth (865.7, 173.0) with 747.8 px error, yielding 6/8 correct and reward = 0."
+}

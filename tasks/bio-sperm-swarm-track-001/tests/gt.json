@@ -1,0 +1,164 @@
+{
+  "task_id": "bio-sperm-swarm-track-001",
+  "dataset": "HSMV: A Dataset of Human Sperm Microscopy Videos (Sivri et al., Nature Scientific Data 2026, CC-BY-4.0, sys-opt sub-HC010 run-049 frames 0..480)",
+  "width": 1320,
+  "height": 1080,
+  "n_frames": 481,
+  "fps": 59.94,
+  "tol_px": 20.0,
+  "min_correct": 8,
+  "targets": {
+    "S01": {
+      "track_id": "cmh9pknyi000l356vomvirdap",
+      "start_xy": [
+        667.5,
+        294.5
+      ],
+      "mid_xy": [
+        661.5,
+        458.0
+      ],
+      "end_xy": [
+        628.5,
+        416.0
+      ],
+      "path_px": 3204.8,
+      "net_px": 127.6,
+      "close_crossing_frames": 86,
+      "min_neighbor_px": 7.1
+    },
+    "S02": {
+      "track_id": "cmgeiebqy0022356vkdkhilqb",
+      "start_xy": [
+        1156.9,
+        549.5
+      ],
+      "mid_xy": [
+        1148.9,
+        562.0
+      ],
+      "end_xy": [
+        1277.5,
+        372.5
+      ],
+      "path_px": 722.0,
+      "net_px": 214.2,
+      "close_crossing_frames": 78,
+      "min_neighbor_px": 9.2
+    },
+    "S03": {
+      "track_id": "cmh6i6s8f000g356veczrjd9u",
+      "start_xy": [
+        1161.9,
+        178.0
+      ],
+      "mid_xy": [
+        1125.9,
+        205.5
+      ],
+      "end_xy": [
+        1065.8,
+        225.0
+      ],
+      "path_px": 1232.4,
+      "net_px": 107.0,
+      "close_crossing_frames": 76,
+      "min_neighbor_px": 5.2
+    },
+    "S04": {
+      "track_id": "cmh9euwip000d356vevdcys8o",
+      "start_xy": [
+        507.4,
+        380.0
+      ],
+      "mid_xy": [
+        863.7,
+        187.0
+      ],
+      "end_xy": [
+        865.7,
+        173.0
+      ],
+      "path_px": 1667.1,
+      "net_px": 413.8,
+      "close_crossing_frames": 68,
+      "min_neighbor_px": 5.3
+    },
+    "S05": {
+      "track_id": "cmh6g8wlb0008356vbvoyh17q",
+      "start_xy": [
+        750.1,
+        97.5
+      ],
+      "mid_xy": [
+        766.6,
+        330.5
+      ],
+      "end_xy": [
+        537.4,
+        524.5
+      ],
+      "path_px": 1247.6,
+      "net_px": 477.0,
+      "close_crossing_frames": 59,
+      "min_neighbor_px": 3.8
+    },
+    "S06": {
+      "track_id": "cmhcspylz0008356v1kk9ikx6",
+      "start_xy": [
+        442.8,
+        596.0
+      ],
+      "mid_xy": [
+        684.5,
+        688.5
+      ],
+      "end_xy": [
+        806.1,
+        908.5
+      ],
+      "path_px": 3030.3,
+      "net_px": 479.2,
+      "close_crossing_frames": 52,
+      "min_neighbor_px": 6.5
+    },
+    "S07": {
+      "track_id": "cmh7xy7ai000c356ve04wwdfr",
+      "start_xy": [
+        388.8,
+        484.5
+      ],
+      "mid_xy": [
+        998.3,
+        614.5
+      ],
+      "end_xy": [
+        728.1,
+        390.5
+      ],
+      "path_px": 3271.4,
+      "net_px": 352.0,
+      "close_crossing_frames": 50,
+      "min_neighbor_px": 5.0
+    },
+    "S08": {
+      "track_id": "cmhct2u14000c356v6ug4qysv",
+      "start_xy": [
+        859.2,
+        558.5
+      ],
+      "mid_xy": [
+        908.2,
+        399.0
+      ],
+      "end_xy": [
+        895.2,
+        237.0
+      ],
+      "path_px": 2038.9,
+      "net_px": 323.5,
+      "close_crossing_frames": 48,
+      "min_neighbor_px": 4.0
+    }
+  }
+}

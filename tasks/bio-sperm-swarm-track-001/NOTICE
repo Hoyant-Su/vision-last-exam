@@ -1,0 +1,6 @@
+Attribution Notice — vle/bio-sperm-swarm-track-001
+
+Source Dataset: HSMV: A Dataset of Human Sperm Microscopy Videos (DFL-KamLab/HSMV_A-Dataset-of-Human-Sperm-Microscopy-Videos, Hugging Face DOI: 10.57967/hf/11092).
+Citation: Atilla Sivri, JiWon Choi, Justin Bopp, Albert Anouna, Matthew VerMilyea, Gustave Alkhoury, Omer Onder Hocaoglu, Moshe Kam, and Ludvik Alkhoury, "A Dataset of Human Sperm Microscopy Videos for Detection, Tracking, and Motility Parameter Analysis," Scientific Data, 2026, doi:10.1038/s41597-026-08776-x.
+License: Creative Commons Attribution 4.0 International (CC BY 4.0).
+Modifications: Extracted the first 481 contiguous frames (frames 0..480, 8.02 s at native 59.94 fps) of sys-opt/rawdata/sub-HC010/ses-01/sys-opt_sub-HC010_ses-01_run-049_video.avi, trimmed 1 right-edge pixel column (1321x1080 -> 1320x1080) for yuv420p compatibility, re-encoded cleanly as silent H.264 MP4 with container metadata stripped, and rendered initial target markers on frame_000_labeled.png from the released manual trajectory ground truth.
