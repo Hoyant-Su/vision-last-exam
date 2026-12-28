@@ -1,0 +1,120 @@
+{
+  "source_platform": "huggingface",
+  "source_id": "tomatica/tomato-leaf-disease:train",
+  "source_license": "CC-BY-4.0",
+  "solvability_reason": "Each 512x512 leaf photograph resolves concentric necrotic target rings of early blight, water-soaked irregular blotches of late blight, angular dark speckling of bacterial spot, and small pale-centered dark-rimmed spots of Septoria leaf spot. Cross-referencing the three labeled reference leaves per pathology uniquely determines all 15 queries with random-guess chance 9.3e-10.",
+  "manifest": {
+    "references": {
+      "lesion_A_ref_1.png": {
+        "label": "lesion_A",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/sanghiang_majalengka/bacterial_spot/sanghiang_majalengka_bacterial_spot_000006.jpg"
+      },
+      "lesion_A_ref_2.png": {
+        "label": "lesion_A",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/samarang_garut/bacterial_spot/samarang_garut_bacterial_spot_000092.jpg"
+      },
+      "lesion_A_ref_3.png": {
+        "label": "lesion_A",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/samarang_garut/bacterial_spot/samarang_garut_bacterial_spot_000110.jpg"
+      },
+      "lesion_B_ref_1.png": {
+        "label": "lesion_B",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/samarang_garut/early_blight/samarang_garut_early_blight_000144.jpg"
+      },
+      "lesion_B_ref_2.png": {
+        "label": "lesion_B",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/sanghiang_majalengka/early_blight/sanghiang_majalengka_early_blight_000078.jpg"
+      },
+      "lesion_B_ref_3.png": {
+        "label": "lesion_B",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/gunungmanik_majalengka/early_blight/gunungmanik_majalengka_early_blight_000023.jpg"
+      },
+      "lesion_C_ref_1.png": {
+        "label": "lesion_C",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/samarang_garut/late_blight/samarang_garut_late_blight_000128.jpg"
+      },
+      "lesion_C_ref_2.png": {
+        "label": "lesion_C",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/sanghiang_majalengka/late_blight/sanghiang_majalengka_late_blight_000001.jpg"
+      },
+      "lesion_C_ref_3.png": {
+        "label": "lesion_C",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/gunungmanik_majalengka/late_blight/gunungmanik_majalengka_late_blight_000015.jpg"
+      },
+      "lesion_D_ref_1.png": {
+        "label": "lesion_D",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/samarang_garut/septoria_leaf_spot/samarang_garut_septoria_leaf_spot_000076.jpg"
+      },
+      "lesion_D_ref_2.png": {
+        "label": "lesion_D",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/gunungmanik_majalengka/septoria_leaf_spot/gunungmanik_majalengka_septoria_leaf_spot_000011.jpg"
+      },
+      "lesion_D_ref_3.png": {
+        "label": "lesion_D",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/samarang_garut/septoria_leaf_spot/samarang_garut_septoria_leaf_spot_000042.jpg"
+      }
+    },
+    "queries": {
+      "leaf_01": {
+        "label": "lesion_D",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/gunungmanik_majalengka/septoria_leaf_spot/gunungmanik_majalengka_septoria_leaf_spot_000090.jpg"
+      },
+      "leaf_02": {
+        "label": "lesion_C",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/samarang_garut/late_blight/samarang_garut_late_blight_000013.jpg"
+      },
+      "leaf_03": {
+        "label": "lesion_C",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/samarang_garut/late_blight/samarang_garut_late_blight_000060.jpg"
+      },
+      "leaf_04": {
+        "label": "lesion_B",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/samarang_garut/early_blight/samarang_garut_early_blight_000117.jpg"
+      },
+      "leaf_05": {
+        "label": "lesion_B",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/samarang_garut/early_blight/samarang_garut_early_blight_000199.jpg"
+      },
+      "leaf_06": {
+        "label": "lesion_A",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/gunungmanik_majalengka/bacterial_spot/gunungmanik_majalengka_bacterial_spot_000071.jpg"
+      },
+      "leaf_07": {
+        "label": "lesion_A",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/gunungmanik_majalengka/bacterial_spot/gunungmanik_majalengka_bacterial_spot_000050.jpg"
+      },
+      "leaf_08": {
+        "label": "lesion_A",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/sanghiang_majalengka/bacterial_spot/sanghiang_majalengka_bacterial_spot_000005.jpg"
+      },
+      "leaf_09": {
+        "label": "lesion_C",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/gunungmanik_majalengka/late_blight/gunungmanik_majalengka_late_blight_000042.jpg"
+      },
+      "leaf_10": {
+        "label": "lesion_C",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/sanghiang_majalengka/late_blight/sanghiang_majalengka_late_blight_000027.jpg"
+      },
+      "leaf_11": {
+        "label": "lesion_D",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/samarang_garut/septoria_leaf_spot/samarang_garut_septoria_leaf_spot_000145.jpg"
+      },
+      "leaf_12": {
+        "label": "lesion_C",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/sanghiang_majalengka/late_blight/sanghiang_majalengka_late_blight_000032.jpg"
+      },
+      "leaf_13": {
+        "label": "lesion_B",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/sanghiang_majalengka/early_blight/sanghiang_majalengka_early_blight_000016.jpg"
+      },
+      "leaf_14": {
+        "label": "lesion_D",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/gunungmanik_majalengka/septoria_leaf_spot/gunungmanik_majalengka_septoria_leaf_spot_000111.jpg"
+      },
+      "leaf_15": {
+        "label": "lesion_A",
+        "orig": "hf://datasets/tomatica/tomato-leaf-disease@dcfcdc91357df0f9761086b4b60ea500a4f6a49a/gunungmanik_majalengka/bacterial_spot/gunungmanik_majalengka_bacterial_spot_000081.jpg"
+      }
+    }
+  }
+}
