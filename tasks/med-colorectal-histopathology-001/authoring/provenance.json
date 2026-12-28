@@ -1,0 +1,120 @@
+{
+  "source_platform": "huggingface",
+  "source_id": "1aurent/NCT-CRC-HE:CRC_VAL_HE_7K",
+  "source_license": "CC-BY-4.0",
+  "solvability_reason": "Each H&E colorectal histopathology patch preserves diagnostic cellular and stromal architecture distinguishing smooth muscle fascicles, normal goblet-cell crypt mucosa, desmoplastic cancer-associated stroma, and atypical adenocarcinoma glands. Comparing all 15 blind query patches against three labeled references per tissue compartment uniquely determines ground truth with random-guess chance 9.3e-10.",
+  "manifest": {
+    "references": {
+      "tissue_A_ref_1.png": {
+        "label": "tissue_A",
+        "orig": "CRC_VAL_HE_7K_0002.parquet_r1917_MUS"
+      },
+      "tissue_A_ref_2.png": {
+        "label": "tissue_A",
+        "orig": "CRC_VAL_HE_7K_0002.parquet_r1804_MUS"
+      },
+      "tissue_A_ref_3.png": {
+        "label": "tissue_A",
+        "orig": "CRC_VAL_HE_7K_0002.parquet_r1916_MUS"
+      },
+      "tissue_B_ref_1.png": {
+        "label": "tissue_B",
+        "orig": "CRC_VAL_HE_7K_0001.parquet_r604_NORM"
+      },
+      "tissue_B_ref_2.png": {
+        "label": "tissue_B",
+        "orig": "CRC_VAL_HE_7K_0001.parquet_r982_NORM"
+      },
+      "tissue_B_ref_3.png": {
+        "label": "tissue_B",
+        "orig": "CRC_VAL_HE_7K_0001.parquet_r427_NORM"
+      },
+      "tissue_C_ref_1.png": {
+        "label": "tissue_C",
+        "orig": "CRC_VAL_HE_7K_0000.parquet_r657_STR"
+      },
+      "tissue_C_ref_2.png": {
+        "label": "tissue_C",
+        "orig": "CRC_VAL_HE_7K_0000.parquet_r600_STR"
+      },
+      "tissue_C_ref_3.png": {
+        "label": "tissue_C",
+        "orig": "CRC_VAL_HE_7K_0000.parquet_r627_STR"
+      },
+      "tissue_D_ref_1.png": {
+        "label": "tissue_D",
+        "orig": "CRC_VAL_HE_7K_0001.parquet_r1963_TUM"
+      },
+      "tissue_D_ref_2.png": {
+        "label": "tissue_D",
+        "orig": "CRC_VAL_HE_7K_0001.parquet_r1764_TUM"
+      },
+      "tissue_D_ref_3.png": {
+        "label": "tissue_D",
+        "orig": "CRC_VAL_HE_7K_0001.parquet_r1467_TUM"
+      }
+    },
+    "queries": {
+      "patch_01": {
+        "label": "tissue_D",
+        "orig": "CRC_VAL_HE_7K_0001.parquet_r1589_TUM"
+      },
+      "patch_02": {
+        "label": "tissue_A",
+        "orig": "CRC_VAL_HE_7K_0002.parquet_r2315_MUS"
+      },
+      "patch_03": {
+        "label": "tissue_B",
+        "orig": "CRC_VAL_HE_7K_0001.parquet_r960_NORM"
+      },
+      "patch_04": {
+        "label": "tissue_A",
+        "orig": "CRC_VAL_HE_7K_0002.parquet_r1971_MUS"
+      },
+      "patch_05": {
+        "label": "tissue_B",
+        "orig": "CRC_VAL_HE_7K_0001.parquet_r436_NORM"
+      },
+      "patch_06": {
+        "label": "tissue_C",
+        "orig": "CRC_VAL_HE_7K_0000.parquet_r551_STR"
+      },
+      "patch_07": {
+        "label": "tissue_A",
+        "orig": "CRC_VAL_HE_7K_0002.parquet_r2243_MUS"
+      },
+      "patch_08": {
+        "label": "tissue_C",
+        "orig": "CRC_VAL_HE_7K_0000.parquet_r502_STR"
+      },
+      "patch_09": {
+        "label": "tissue_C",
+        "orig": "CRC_VAL_HE_7K_0000.parquet_r433_STR"
+      },
+      "patch_10": {
+        "label": "tissue_D",
+        "orig": "CRC_VAL_HE_7K_0001.parquet_r1283_TUM"
+      },
+      "patch_11": {
+        "label": "tissue_C",
+        "orig": "CRC_VAL_HE_7K_0000.parquet_r380_STR"
+      },
+      "patch_12": {
+        "label": "tissue_B",
+        "orig": "CRC_VAL_HE_7K_0001.parquet_r969_NORM"
+      },
+      "patch_13": {
+        "label": "tissue_A",
+        "orig": "CRC_VAL_HE_7K_0002.parquet_r2152_MUS"
+      },
+      "patch_14": {
+        "label": "tissue_C",
+        "orig": "CRC_VAL_HE_7K_0000.parquet_r580_STR"
+      },
+      "patch_15": {
+        "label": "tissue_D",
+        "orig": "CRC_VAL_HE_7K_0001.parquet_r1164_TUM"
+      }
+    }
+  }
+}
