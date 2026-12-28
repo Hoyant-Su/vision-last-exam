@@ -1,0 +1,120 @@
+{
+  "source_platform": "huggingface",
+  "source_id": "anupamavm/sri_lankan_tea_leaf_diseases:train",
+  "source_license": "MIT",
+  "solvability_reason": "Each 512x512 field photograph captures diagnostic foliar lesion borders, necrotic color gradients (black vs brown vs silvery-gray centers), blister depressions, and fungal fruiting-body speckling across four distinct tea-blight pathogens. Comparing blind query lesions against the three labeled references per class uniquely identifies each pathogen while preventing color-histogram shortcuts. Exact 15/15 scoring gives random-guess chance 9.3e-10.",
+  "manifest": {
+    "references": {
+      "blight_A_ref_1.png": {
+        "label": "blight_A",
+        "orig": "train_row_2"
+      },
+      "blight_A_ref_2.png": {
+        "label": "blight_A",
+        "orig": "train_row_4"
+      },
+      "blight_A_ref_3.png": {
+        "label": "blight_A",
+        "orig": "train_row_0"
+      },
+      "blight_B_ref_1.png": {
+        "label": "blight_B",
+        "orig": "train_row_72"
+      },
+      "blight_B_ref_2.png": {
+        "label": "blight_B",
+        "orig": "train_row_70"
+      },
+      "blight_B_ref_3.png": {
+        "label": "blight_B",
+        "orig": "train_row_73"
+      },
+      "blight_C_ref_1.png": {
+        "label": "blight_C",
+        "orig": "train_row_171"
+      },
+      "blight_C_ref_2.png": {
+        "label": "blight_C",
+        "orig": "train_row_168"
+      },
+      "blight_C_ref_3.png": {
+        "label": "blight_C",
+        "orig": "train_row_167"
+      },
+      "blight_D_ref_1.png": {
+        "label": "blight_D",
+        "orig": "train_row_375"
+      },
+      "blight_D_ref_2.png": {
+        "label": "blight_D",
+        "orig": "train_row_373"
+      },
+      "blight_D_ref_3.png": {
+        "label": "blight_D",
+        "orig": "train_row_372"
+      }
+    },
+    "queries": {
+      "leaf_01": {
+        "label": "blight_D",
+        "orig": "train_row_370"
+      },
+      "leaf_02": {
+        "label": "blight_A",
+        "orig": "train_row_3"
+      },
+      "leaf_03": {
+        "label": "blight_B",
+        "orig": "train_row_75"
+      },
+      "leaf_04": {
+        "label": "blight_B",
+        "orig": "train_row_67"
+      },
+      "leaf_05": {
+        "label": "blight_B",
+        "orig": "train_row_69"
+      },
+      "leaf_06": {
+        "label": "blight_C",
+        "orig": "train_row_174"
+      },
+      "leaf_07": {
+        "label": "blight_C",
+        "orig": "train_row_172"
+      },
+      "leaf_08": {
+        "label": "blight_D",
+        "orig": "train_row_368"
+      },
+      "leaf_09": {
+        "label": "blight_B",
+        "orig": "train_row_71"
+      },
+      "leaf_10": {
+        "label": "blight_D",
+        "orig": "train_row_369"
+      },
+      "leaf_11": {
+        "label": "blight_A",
+        "orig": "train_row_5"
+      },
+      "leaf_12": {
+        "label": "blight_C",
+        "orig": "train_row_169"
+      },
+      "leaf_13": {
+        "label": "blight_A",
+        "orig": "train_row_1"
+      },
+      "leaf_14": {
+        "label": "blight_A",
+        "orig": "train_row_8"
+      },
+      "leaf_15": {
+        "label": "blight_B",
+        "orig": "train_row_68"
+      }
+    }
+  }
+}
