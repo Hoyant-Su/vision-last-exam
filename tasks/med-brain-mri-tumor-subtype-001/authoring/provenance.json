@@ -1,0 +1,120 @@
+{
+  "source_platform": "huggingface",
+  "source_id": "BJyotibrat/Masoud-Nickparvar-Brain-Tumor-MRI-Dataset:train",
+  "source_license": "CC-BY-4.0",
+  "solvability_reason": "Each 512x512 cranial MRI slice resolves anatomical compartment (intra-axial parenchyma, extra-axial dural convexity/falx, sellar/suprasellar fossa) and mass-effect margins across glioma, meningioma, pituitary tumor, and normal controls. Ground truth is verified clinically in the source dataset, and matching against the three labeled references per finding uniquely determines all 15 query scans with random-guess chance 9.3e-10.",
+  "manifest": {
+    "references": {
+      "finding_A_ref_1.png": {
+        "label": "finding_A",
+        "orig": "train_r2"
+      },
+      "finding_A_ref_2.png": {
+        "label": "finding_A",
+        "orig": "train_r3"
+      },
+      "finding_A_ref_3.png": {
+        "label": "finding_A",
+        "orig": "train_r8"
+      },
+      "finding_B_ref_1.png": {
+        "label": "finding_B",
+        "orig": "train_r607"
+      },
+      "finding_B_ref_2.png": {
+        "label": "finding_B",
+        "orig": "train_r604"
+      },
+      "finding_B_ref_3.png": {
+        "label": "finding_B",
+        "orig": "train_r602"
+      },
+      "finding_C_ref_1.png": {
+        "label": "finding_C",
+        "orig": "train_r900"
+      },
+      "finding_C_ref_2.png": {
+        "label": "finding_C",
+        "orig": "train_r907"
+      },
+      "finding_C_ref_3.png": {
+        "label": "finding_C",
+        "orig": "train_r903"
+      },
+      "finding_D_ref_1.png": {
+        "label": "finding_D",
+        "orig": "train_r1203"
+      },
+      "finding_D_ref_2.png": {
+        "label": "finding_D",
+        "orig": "train_r1205"
+      },
+      "finding_D_ref_3.png": {
+        "label": "finding_D",
+        "orig": "train_r1207"
+      }
+    },
+    "queries": {
+      "scan_01": {
+        "label": "finding_B",
+        "orig": "train_r608"
+      },
+      "scan_02": {
+        "label": "finding_B",
+        "orig": "train_r605"
+      },
+      "scan_03": {
+        "label": "finding_D",
+        "orig": "train_r1208"
+      },
+      "scan_04": {
+        "label": "finding_C",
+        "orig": "train_r904"
+      },
+      "scan_05": {
+        "label": "finding_D",
+        "orig": "train_r1202"
+      },
+      "scan_06": {
+        "label": "finding_D",
+        "orig": "train_r1200"
+      },
+      "scan_07": {
+        "label": "finding_A",
+        "orig": "train_r5"
+      },
+      "scan_08": {
+        "label": "finding_D",
+        "orig": "train_r1201"
+      },
+      "scan_09": {
+        "label": "finding_A",
+        "orig": "train_r4"
+      },
+      "scan_10": {
+        "label": "finding_C",
+        "orig": "train_r906"
+      },
+      "scan_11": {
+        "label": "finding_D",
+        "orig": "train_r1206"
+      },
+      "scan_12": {
+        "label": "finding_C",
+        "orig": "train_r905"
+      },
+      "scan_13": {
+        "label": "finding_B",
+        "orig": "train_r600"
+      },
+      "scan_14": {
+        "label": "finding_A",
+        "orig": "train_r7"
+      },
+      "scan_15": {
+        "label": "finding_B",
+        "orig": "train_r603"
+      }
+    }
+  }
+}
