@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/med-retinal-vessel-morphometry-001"
+version = "0.1.0"
+description = "Quantitative retinal fundus microvascular morphometry measuring total vascular area fraction and superior-to-inferior vascular hemisphere ratio across 10 expert-segmented DRIVE clinical retinal photographs."
+keywords = ["ophthalmology", "retinal-fundus", "microvasculature", "morphometry", "super-decoding"]
+
+[agent]
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+
+[metadata]
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+audio_removed = true
+image_count = 10
+image_resolution = "565x584"
+source_platform = "huggingface"
+source_id = "Zomba/DRIVE-digital-retinal-images-for-vessel-extraction:train"
+source_license = "MIT"
+reward_rule = "all_10_fundus_vessel_fraction_within_0.012_and_ratio_within_0.15"
+face_policy = "strict_zero_face"
