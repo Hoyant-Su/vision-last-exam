@@ -1,0 +1,233 @@
+{
+  "task_id": "med-echocardiogram-lvef-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "web_search": "disabled",
+  "run_date_utc": "2026-12-28",
+  "duration_sec": 1374,
+  "tool_commands_executed": 22,
+  "usage": {
+    "input_tokens": 2628508,
+    "cached_input_tokens": 2509881,
+    "output_tokens": 16479,
+    "reasoning_output_tokens": 7327
+  },
+  "valid_format": true,
+  "reward": 0,
+  "passed": false,
+  "metrics": {
+    "mae_pp": 6.31,
+    "max_abs_err_pp": 17.5,
+    "spearman_rho": 0.8909090909090909,
+    "cases_within_tol": 9,
+    "total_cases": 10
+  },
+  "thresholds": {
+    "mae_tol_pp": 6.0,
+    "max_err_tol_pp": 12.0,
+    "min_spearman": 0.85
+  },
+  "submitted_answer": {
+    "lvef_pct": {
+      "case_01": 39.4,
+      "case_02": 53.8,
+      "case_03": 52.9,
+      "case_04": 34.9,
+      "case_05": 62.3,
+      "case_06": 40.0,
+      "case_07": 28.7,
+      "case_08": 29.6,
+      "case_09": 58.7,
+      "case_10": 56.0
+    }
+  },
+  "per_case": {
+    "case_01": {
+      "pred_lvef_pct": 39.4,
+      "gt_lvef_pct": 50.7,
+      "abs_err_pp": 11.3,
+      "within_tol": true
+    },
+    "case_02": {
+      "pred_lvef_pct": 53.8,
+      "gt_lvef_pct": 58.5,
+      "abs_err_pp": 4.7,
+      "within_tol": true
+    },
+    "case_03": {
+      "pred_lvef_pct": 52.9,
+      "gt_lvef_pct": 70.4,
+      "abs_err_pp": 17.5,
+      "within_tol": false
+    },
+    "case_04": {
+      "pred_lvef_pct": 34.9,
+      "gt_lvef_pct": 36.9,
+      "abs_err_pp": 2.0,
+      "within_tol": true
+    },
+    "case_05": {
+      "pred_lvef_pct": 62.3,
+      "gt_lvef_pct": 74.2,
+      "abs_err_pp": 11.9,
+      "within_tol": true
+    },
+    "case_06": {
+      "pred_lvef_pct": 40.0,
+      "gt_lvef_pct": 42.5,
+      "abs_err_pp": 2.5,
+      "within_tol": true
+    },
+    "case_07": {
+      "pred_lvef_pct": 28.7,
+      "gt_lvef_pct": 31.2,
+      "abs_err_pp": 2.5,
+      "within_tol": true
+    },
+    "case_08": {
+      "pred_lvef_pct": 29.6,
+      "gt_lvef_pct": 28.9,
+      "abs_err_pp": 0.7,
+      "within_tol": true
+    },
+    "case_09": {
+      "pred_lvef_pct": 58.7,
+      "gt_lvef_pct": 62.1,
+      "abs_err_pp": 3.4,
+      "within_tol": true
+    },
+    "case_10": {
+      "pred_lvef_pct": 56.0,
+      "gt_lvef_pct": 62.6,
+      "abs_err_pp": 6.6,
+      "within_tol": true
+    }
+  },
+  "classical_cv_baseline": {
+    "method": "Dark-cavity intensity thresholding + area-length surrogate across A4C/A2C",
+    "mae_pp": 43.77,
+    "spearman_rho": 0.661,
+    "reward": 0
+  },
+  "blind_text_only_baseline": {
+    "method": "Constant population-mean prediction (50.0% for all 10 cases)",
+    "mae_pp": 13.71,
+    "max_abs_err_pp": 24.2,
+    "reward": 0
+  },
+  "failure_attribution": "The model produced valid JSON and applied the full biplane Simpson's 20-disk rule using manually traced 14-point LV endocardial polygons across ED and ES frames in both A4C and A2C views. While it tracked severely dilated, low-EF ventricles closely (case_04: 2.0 pp, case_06: 2.5 pp, case_07: 2.5 pp, case_08: 0.7 pp), it systematically underestimated systolic contraction in preserved and hyperdynamic hearts where papillary muscles, trabeculations, and mitral subvalvular speckle obscure the contracted end-systolic endocardial boundary (case_03: 52.9% vs 70.4%, error 17.5 pp; case_05: 62.3% vs 74.2%, error 11.9 pp; case_01: 39.4% vs 50.7%, error 11.3 pp), failing both the MAE <= 6.0 pp gate (6.31 pp) and the per-case <= 12.0 pp gate (17.5 pp).",
+  "source_manifest": {
+    "manifest": [
+      {
+        "case_id": "case_01",
+        "patient": "patient0078",
+        "clinical_ef_pct": 42,
+        "mask_biplane_ef_pct": 50.27,
+        "n4": 23,
+        "n2": 20,
+        "gt_simpson20_ef_pct": 50.7,
+        "edv_mm3": 77246.3,
+        "esv_mm3": 38058.4
+      },
+      {
+        "case_id": "case_02",
+        "patient": "patient0035",
+        "clinical_ef_pct": 48,
+        "mask_biplane_ef_pct": 57.94,
+        "n4": 23,
+        "n2": 20,
+        "gt_simpson20_ef_pct": 58.5,
+        "edv_mm3": 82868.3,
+        "esv_mm3": 34400.6
+      },
+      {
+        "case_id": "case_03",
+        "patient": "patient0119",
+        "clinical_ef_pct": 64,
+        "mask_biplane_ef_pct": 70.49,
+        "n4": 18,
+        "n2": 16,
+        "gt_simpson20_ef_pct": 70.4,
+        "edv_mm3": 76596.6,
+        "esv_mm3": 22661.0
+      },
+      {
+        "case_id": "case_04",
+        "patient": "patient0056",
+        "clinical_ef_pct": 37,
+        "mask_biplane_ef_pct": 36.41,
+        "n4": 15,
+        "n2": 16,
+        "gt_simpson20_ef_pct": 36.9,
+        "edv_mm3": 232651.2,
+        "esv_mm3": 146779.2
+      },
+      {
+        "case_id": "case_05",
+        "patient": "patient0189",
+        "clinical_ef_pct": 69,
+        "mask_biplane_ef_pct": 74.64,
+        "n4": 24,
+        "n2": 22,
+        "gt_simpson20_ef_pct": 74.2,
+        "edv_mm3": 49752.7,
+        "esv_mm3": 12836.0
+      },
+      {
+        "case_id": "case_06",
+        "patient": "patient0025",
+        "clinical_ef_pct": 32,
+        "mask_biplane_ef_pct": 40.42,
+        "n4": 17,
+        "n2": 15,
+        "gt_simpson20_ef_pct": 42.5,
+        "edv_mm3": 131539.8,
+        "esv_mm3": 75622.7
+      },
+      {
+        "case_id": "case_07",
+        "patient": "patient0081",
+        "clinical_ef_pct": 26,
+        "mask_biplane_ef_pct": 30.62,
+        "n4": 16,
+        "n2": 20,
+        "gt_simpson20_ef_pct": 31.2,
+        "edv_mm3": 165174.1,
+        "esv_mm3": 113608.2
+      },
+      {
+        "case_id": "case_08",
+        "patient": "patient0038",
+        "clinical_ef_pct": 21,
+        "mask_biplane_ef_pct": 26.95,
+        "n4": 22,
+        "n2": 24,
+        "gt_simpson20_ef_pct": 28.9,
+        "edv_mm3": 184672.4,
+        "esv_mm3": 131218.8
+      },
+      {
+        "case_id": "case_09",
+        "patient": "patient0110",
+        "clinical_ef_pct": 53,
+        "mask_biplane_ef_pct": 62.73,
+        "n4": 20,
+        "n2": 16,
+        "gt_simpson20_ef_pct": 62.1,
+        "edv_mm3": 100629.1,
+        "esv_mm3": 38158.7
+      },
+      {
+        "case_id": "case_10",
+        "patient": "patient0017",
+        "clinical_ef_pct": 58,
+        "mask_biplane_ef_pct": 63.6,
+        "n4": 21,
+        "n2": 18,
+        "gt_simpson20_ef_pct": 62.6,
+        "edv_mm3": 69444.2,
+        "esv_mm3": 25965.1
+      }
+    ]
+  }
+}

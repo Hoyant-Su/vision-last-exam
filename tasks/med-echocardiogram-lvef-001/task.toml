@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-echocardiogram-lvef-001"
+version = "0.1.0"
+description = "Quantitative biplane Left Ventricular Ejection Fraction (LVEF %) estimation from paired 4-chamber and 2-chamber clinical echocardiogram cine videos across 10 patients"
+keywords = ["vle", "superhuman-vision", "medicine", "echocardiogram", "ultrasound", "cardiology", "lvef", "super-decoding", "D02", "med"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "huggingface"
+source_id = "miyuki17/CAMUS_public:database_nifti"
+source_license = "CC-BY-NC-SA-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "640x320"
+video_fps = 15
+video_duration_sec = 50.7
+reward_rule = "binary pass/fail {0, 1}: 1 iff MAE <= 6.0 pp AND all 10/10 cases satisfy |err| <= 12.0 pp AND Spearman rho >= 0.85 against cardiologist biplane LVEF ground truth"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

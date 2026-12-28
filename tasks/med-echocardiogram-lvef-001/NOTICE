@@ -1,0 +1,6 @@
+Attribution Notice — vle/med-echocardiogram-lvef-001
+
+Source Dataset: CAMUS (Cardiac Acquisitions for Multi-structure Ultrasound Segmentation), distributed via Hugging Face (`miyuki17/CAMUS_public`)
+Mandatory Citation: S. Leclerc, E. Smistad, J. Pedrosa, A. Ostvik, F. Cervenansky, F. Espinosa, T. Espeland, E. A. R. Berg, P.-M. Jodoin, T. Grenier, C. Lartizien, J. D'hooge, L. Lovstakken, O. Bernard, "Deep Learning for Segmentation using an Open Large-Scale Dataset in 2D Echocardiography," IEEE Transactions on Medical Imaging, vol. 38, no. 9, pp. 2198–2210, 2019.
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) — strictly for non-commercial scientific research purposes.
+Modifications: Selected 10 Good-quality anonymized patient cases spanning reduced to normal LVEF, converted paired 4CH and 2CH NIfTI systolic half-sequences to synchronized 640x320 @ 15 fps silent H.264 cine loops with container metadata stripped.
