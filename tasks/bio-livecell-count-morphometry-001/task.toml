@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "vle/bio-livecell-count-morphometry-001"
+version = "0.1.0"
+description = "Quantitative dense live-cell microscopy counting and cellular foreground area-fraction measurement across 8 silver-truth segmented Cell Tracking Challenge 2D frames."
+keywords = ["cell-tracking", "live-cell-microscopy", "counting", "morphometry", "hyper-capacity"]
+
+[agent]
+timeout_sec = 1800
+
+[environment]
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+
+[metadata]
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+audio_removed = true
+image_count = 8
+image_resolution = "native"
+source_platform = "huggingface"
+source_id = "mralbu/cell-tracking-challenge-2d:silver_truth"
+source_license = "CC-BY-4.0"
+reward_rule = "all_frames_count_within_10pct_and_area_within_0.03"
+face_policy = "strict_zero_face"

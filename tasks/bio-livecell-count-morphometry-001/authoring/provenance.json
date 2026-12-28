@@ -1,0 +1,96 @@
+{
+  "source_platform": "huggingface",
+  "source_id": "mralbu/cell-tracking-challenge-2d:silver_truth",
+  "source_license": "CC-BY-4.0",
+  "solvability_reason": "Each microscopy frame comes directly from the Cell Tracking Challenge 2D silver-truth benchmark with pixel-exact multi-instance segmentation masks. Individual cells and their foreground occupancy are directly visible against the background; requiring simultaneous count accuracy within max(2, 10%) and area-fraction accuracy within 0.03 across all 8 frames eliminates coarse guessing while exceeding inter-annotator boundary uncertainty.",
+  "manifest": {
+    "frame_01": {
+      "source": "s0_01_0",
+      "size": [
+        512,
+        512
+      ],
+      "gt": {
+        "cell_count": 10,
+        "area_fraction": 0.396
+      }
+    },
+    "frame_02": {
+      "source": "s0_01_24",
+      "size": [
+        512,
+        512
+      ],
+      "gt": {
+        "cell_count": 12,
+        "area_fraction": 0.4367
+      }
+    },
+    "frame_03": {
+      "source": "s0_01_48",
+      "size": [
+        512,
+        512
+      ],
+      "gt": {
+        "cell_count": 13,
+        "area_fraction": 0.5433
+      }
+    },
+    "frame_04": {
+      "source": "s0_01_72",
+      "size": [
+        512,
+        512
+      ],
+      "gt": {
+        "cell_count": 15,
+        "area_fraction": 0.6221
+      }
+    },
+    "frame_05": {
+      "source": "s0_02_11",
+      "size": [
+        512,
+        512
+      ],
+      "gt": {
+        "cell_count": 9,
+        "area_fraction": 0.4006
+      }
+    },
+    "frame_06": {
+      "source": "s0_02_35",
+      "size": [
+        512,
+        512
+      ],
+      "gt": {
+        "cell_count": 10,
+        "area_fraction": 0.5363
+      }
+    },
+    "frame_07": {
+      "source": "s0_02_59",
+      "size": [
+        512,
+        512
+      ],
+      "gt": {
+        "cell_count": 13,
+        "area_fraction": 0.6163
+      }
+    },
+    "frame_08": {
+      "source": "s0_02_83",
+      "size": [
+        512,
+        512
+      ],
+      "gt": {
+        "cell_count": 17,
+        "area_fraction": 0.6612
+      }
+    }
+  }
+}
