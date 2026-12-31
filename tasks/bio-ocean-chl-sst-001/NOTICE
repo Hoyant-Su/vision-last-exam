@@ -1,0 +1,4 @@
+This task uses public-domain NASA Earthdata Global Imagery Browse Services (GIBS) oceanographic observations (https://gibs.earthdata.nasa.gov/):
+- Sea Surface Temperature: GHRSST Level 4 MUR Global Foundation Sea Surface Temperature Analysis (1 km), Public Domain.
+- Phytoplankton Chlorophyll-a: 9-day cloud-free composite of Suomi NPP VIIRS and Aqua MODIS Level-2 Ocean Color Chlorophyll-a, Public Domain.
+All 15 fields cover strictly open-ocean mesoscale eddy currents with zero land masses, coastlines, or human faces.

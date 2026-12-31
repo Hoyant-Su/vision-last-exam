@@ -1,0 +1,210 @@
+{
+  "task_id": "bio-ocean-chl-sst-001",
+  "source_platform": "nasa_gibs",
+  "source_id": "NASA-GIBS-GHRSST-L4-MUR-SST-and-VIIRS-MODIS-Chlorophyll-A",
+  "source_license": "Public Domain (US Government Work)",
+  "n_refs": 2,
+  "n_blind": 13,
+  "fft_resampling_angle_mean_err_mod90_deg": 23.47,
+  "fft_resampling_angle_expected_random_deg": 22.5,
+  "references": {
+    "ref_01_query.png": {
+      "parent": "ref_01_parent.png",
+      "center_x": 124.27,
+      "center_y": 151.18,
+      "rotation_deg": 342.58,
+      "scale": 1.0332
+    },
+    "ref_02_query.png": {
+      "parent": "ref_02_parent.png",
+      "center_x": 141.15,
+      "center_y": 134.36,
+      "rotation_deg": 205.22,
+      "scale": 0.9742
+    }
+  },
+  "items": [
+    {
+      "query": "chl_02.png",
+      "parent": "sst_01.png",
+      "meta": {
+        "id": "eddy_03",
+        "zone": "gulf_stream_3",
+        "center_x": 144.49,
+        "center_y": 127.43,
+        "rotation_deg": 296.57,
+        "scale": 1.0292,
+        "diam_frac": 0.4858,
+        "fft_err90": 17.4
+      }
+    },
+    {
+      "query": "chl_12.png",
+      "parent": "sst_02.png",
+      "meta": {
+        "id": "eddy_04",
+        "zone": "kuroshio_1",
+        "center_x": 80.31,
+        "center_y": 126.06,
+        "rotation_deg": 62.44,
+        "scale": 1.002,
+        "diam_frac": 0.499,
+        "fft_err90": 42.4
+      }
+    },
+    {
+      "query": "chl_07.png",
+      "parent": "sst_03.png",
+      "meta": {
+        "id": "eddy_08",
+        "zone": "agulhas_2",
+        "center_x": 100.28,
+        "center_y": 119.72,
+        "rotation_deg": 352.74,
+        "scale": 0.9354,
+        "diam_frac": 0.5346,
+        "fft_err90": 21.3
+      }
+    },
+    {
+      "query": "chl_01.png",
+      "parent": "sst_04.png",
+      "meta": {
+        "id": "eddy_13",
+        "zone": "eac_tasman_1",
+        "center_x": 117.02,
+        "center_y": 100.81,
+        "rotation_deg": 118.92,
+        "scale": 0.9539,
+        "diam_frac": 0.5241,
+        "fft_err90": 32.1
+      }
+    },
+    {
+      "query": "chl_03.png",
+      "parent": "sst_05.png",
+      "meta": {
+        "id": "eddy_07",
+        "zone": "agulhas_1",
+        "center_x": 101.28,
+        "center_y": 160.98,
+        "rotation_deg": 106.63,
+        "scale": 0.9685,
+        "diam_frac": 0.5163,
+        "fft_err90": 17.6
+      }
+    },
+    {
+      "query": "chl_10.png",
+      "parent": "sst_06.png",
+      "meta": {
+        "id": "eddy_11",
+        "zone": "malvinas_2",
+        "center_x": 140.3,
+        "center_y": 90.24,
+        "rotation_deg": 68.73,
+        "scale": 0.9109,
+        "diam_frac": 0.5489,
+        "fft_err90": 19.7
+      }
+    },
+    {
+      "query": "chl_13.png",
+      "parent": "sst_07.png",
+      "meta": {
+        "id": "eddy_14",
+        "zone": "eac_tasman_2",
+        "center_x": 111.63,
+        "center_y": 124.45,
+        "rotation_deg": 258.01,
+        "scale": 0.8513,
+        "diam_frac": 0.5874,
+        "fft_err90": 27.0
+      }
+    },
+    {
+      "query": "chl_11.png",
+      "parent": "sst_08.png",
+      "meta": {
+        "id": "eddy_10",
+        "zone": "malvinas_1",
+        "center_x": 114.76,
+        "center_y": 117.71,
+        "rotation_deg": 187.14,
+        "scale": 0.8413,
+        "diam_frac": 0.5943,
+        "fft_err90": 8.1
+      }
+    },
+    {
+      "query": "chl_06.png",
+      "parent": "sst_09.png",
+      "meta": {
+        "id": "eddy_05",
+        "zone": "kuroshio_2",
+        "center_x": 135.48,
+        "center_y": 147.5,
+        "rotation_deg": 48.7,
+        "scale": 0.883,
+        "diam_frac": 0.5663,
+        "fft_err90": 16.3
+      }
+    },
+    {
+      "query": "chl_08.png",
+      "parent": "sst_10.png",
+      "meta": {
+        "id": "eddy_15",
+        "zone": "calif_offshore",
+        "center_x": 102.53,
+        "center_y": 91.68,
+        "rotation_deg": 139.32,
+        "scale": 1.0356,
+        "diam_frac": 0.4828,
+        "fft_err90": 39.7
+      }
+    },
+    {
+      "query": "chl_09.png",
+      "parent": "sst_11.png",
+      "meta": {
+        "id": "eddy_09",
+        "zone": "agulhas_3",
+        "center_x": 110.54,
+        "center_y": 119.17,
+        "rotation_deg": 92.09,
+        "scale": 0.9758,
+        "diam_frac": 0.5124,
+        "fft_err90": 3.1
+      }
+    },
+    {
+      "query": "chl_05.png",
+      "parent": "sst_12.png",
+      "meta": {
+        "id": "eddy_12",
+        "zone": "malvinas_3",
+        "center_x": 122.07,
+        "center_y": 105.95,
+        "rotation_deg": 236.43,
+        "scale": 0.9126,
+        "diam_frac": 0.5479,
+        "fft_err90": 28.6
+      }
+    },
+    {
+      "query": "chl_04.png",
+      "parent": "sst_13.png",
+      "meta": {
+        "id": "eddy_01",
+        "zone": "gulf_stream_1",
+        "center_x": 142.93,
+        "center_y": 106.32,
+        "rotation_deg": 237.23,
+        "scale": 0.8819,
+        "diam_frac": 0.5669,
+        "fft_err90": 31.8
+      }
+    }
+  ]
+}
