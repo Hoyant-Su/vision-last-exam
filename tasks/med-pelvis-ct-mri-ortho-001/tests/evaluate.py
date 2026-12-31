@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Verifier for med-pelvis-ct-mri-ortho-001 (Harbor 1.4 strict binary orthogonal plane localization)."""
+"""Verifier for med-pelvis-ct-mri-ortho-001 (Harbor 1.4 strict binary orthogonal 3D localization)."""
 
 import argparse
+from decimal import Decimal, InvalidOperation
 import json
-import math
 from pathlib import Path
+
+MAX_ABS_COORD = Decimal("1e100")
 
 
 def strict_object_pairs_hook(pairs):
@@ -22,16 +24,24 @@ def strict_object_pairs_hook(pairs):
 
 
 def reject_nonfinite(val: str):
-    raise ValueError(f"Non-standard JSON numeric constant not allowed: {val!r}")
+    raise ValueError(f"Non-standard JSON constant not allowed: {val!r}")
 
 
-def is_valid_number(val) -> bool:
-    if isinstance(val, bool) or not isinstance(val, (int, float)):
-        return False
-    try:
-        return math.isfinite(float(val))
-    except OverflowError:
-        return False
+def parse_decimal_number(val) -> Decimal | None:
+    if isinstance(val, bool):
+        return None
+    if isinstance(val, Decimal):
+        d = val
+    elif isinstance(val, (int, float)):
+        try:
+            d = Decimal(str(val))
+        except InvalidOperation:
+            return None
+    else:
+        return None
+    if not d.is_finite() or abs(d) > MAX_ABS_COORD:
+        return None
+    return d
 
 
 def fail_result(reason: str, reward_path: Path, report_path: Path) -> None:
@@ -58,9 +68,14 @@ def main() -> int:
     parser.add_argument("--report", required=True)
     args = parser.parse_args()
 
-    gt = json.loads(Path(args.gt).read_text(encoding="utf-8"))
+    gt = json.loads(
+        Path(args.gt).read_text(encoding="utf-8"),
+        parse_float=Decimal,
+        parse_int=Decimal,
+    )
     gt_matches = gt["matches"]
-    max_row_err = float(gt["thresholds"]["max_row_err_px"])
+    max_row_err = parse_decimal_number(gt["thresholds"]["max_row_err_px"])
+    assert max_row_err is not None
     expected_cts = set(gt_matches.keys())
     expected_mris = {v["mri"] for v in gt_matches.values()}
     total = len(expected_cts)
@@ -81,6 +96,8 @@ def main() -> int:
             raw_text,
             object_pairs_hook=strict_object_pairs_hook,
             parse_constant=reject_nonfinite,
+            parse_float=Decimal,
+            parse_int=Decimal,
         )
     except Exception as exc:
         fail_result(f"Malformed or non-strict JSON in {pred_path}: {exc}", reward_path, report_path)
@@ -99,8 +116,8 @@ def main() -> int:
     per_item = {}
     patient_hits = 0
     pass_count = 0
-    y_errs = []
-    z_errs = []
+    y_errs: list[Decimal] = []
+    z_errs: list[Decimal] = []
 
     for cfn in sorted(expected_cts):
         entry = pred_matches[cfn]
@@ -112,19 +129,24 @@ def main() -> int:
                 fail_result(f"Missing field '{rk}' in {cfn}.", reward_path, report_path)
                 return 0
         mfn = entry["mri"]
-        cy, mz = entry["ct_coronal_y"], entry["mri_axial_z"]
+        cy = parse_decimal_number(entry["ct_coronal_y"])
+        mz = parse_decimal_number(entry["mri_axial_z"])
         if not isinstance(mfn, str) or mfn not in expected_mris:
             fail_result(f"Invalid mri '{mfn}' in {cfn}.", reward_path, report_path)
             return 0
-        if not (is_valid_number(cy) and is_valid_number(mz)):
+        if cy is None or mz is None:
             fail_result(f"ct_coronal_y and mri_axial_z in {cfn} must be finite numbers.", reward_path, report_path)
             return 0
 
         provided_mris.append(mfn)
         g = gt_matches[cfn]
+        gy = parse_decimal_number(g["ct_coronal_y"])
+        gz = parse_decimal_number(g["mri_axial_z"])
+        assert gy is not None and gz is not None
+
         pat_ok = (mfn == g["mri"])
-        ye = abs(float(cy) - float(g["ct_coronal_y"])) if pat_ok else 999.0
-        ze = abs(float(mz) - float(g["mri_axial_z"])) if pat_ok else 999.0
+        ye = abs(cy - gy) if pat_ok else Decimal("999")
+        ze = abs(mz - gz) if pat_ok else Decimal("999")
         ok = pat_ok and (ye <= max_row_err) and (ze <= max_row_err)
         if pat_ok:
             patient_hits += 1
@@ -135,8 +157,8 @@ def main() -> int:
         per_item[cfn] = {
             "pass": ok,
             "patient_match": pat_ok,
-            "ct_y_err_px": round(ye, 2) if pat_ok else None,
-            "mri_z_err_px": round(ze, 2) if pat_ok else None,
+            "ct_y_err_px": round(float(ye), 2) if pat_ok else None,
+            "mri_z_err_px": round(float(ze), 2) if pat_ok else None,
         }
 
     is_bijection = (len(set(provided_mris)) == total) and (set(provided_mris) == expected_mris)
@@ -149,9 +171,9 @@ def main() -> int:
         "patient_hits": patient_hits,
         "total_count": total,
         "is_valid_bijection": is_bijection,
-        "mean_ct_y_err_px": round(sum(y_errs) / len(y_errs), 2) if y_errs else None,
-        "mean_mri_z_err_px": round(sum(z_errs) / len(z_errs), 2) if z_errs else None,
-        "thresholds": gt["thresholds"],
+        "mean_ct_y_err_px": round(float(sum(y_errs) / len(y_errs)), 2) if y_errs else None,
+        "mean_mri_z_err_px": round(float(sum(z_errs) / len(z_errs)), 2) if z_errs else None,
+        "thresholds": {"max_row_err_px": float(max_row_err)},
         "per_item": per_item,
     }
     reward_path.write_text(f"{reward}\n", encoding="utf-8")
