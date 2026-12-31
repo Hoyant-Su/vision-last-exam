@@ -1,0 +1,159 @@
+{
+  "task_id": "med-pet-ct-ortho-001",
+  "source": "autoPET-III (CC-BY-NC-4.0, single-tracer PSMA-PET/CT cohort)",
+  "uniform_resampling_grid": {
+    "ct_native_crop": [
+      128,
+      128
+    ],
+    "pet_native_crop": [
+      104,
+      128
+    ],
+    "output_px": [
+      256,
+      256
+    ]
+  },
+  "pet_axial_z_midpoint_offset_mean_px": 24.9,
+  "pet_axial_z_midpoint_offset_max_px": 67.69,
+  "references": [
+    {
+      "id": "pat_02",
+      "patient_hash": "83df8050261c44fd",
+      "stem": "psma_83df8050261c44fd_2021-07-10",
+      "ct_coronal_y": 122.5,
+      "pet_axial_z": 126.27,
+      "fov_vox": 128,
+      "slab_h_vox": 104
+    },
+    {
+      "id": "pat_10",
+      "patient_hash": "751d8b9d08e7859c",
+      "stem": "psma_751d8b9d08e7859c_2021-11-20",
+      "ct_coronal_y": 118.5,
+      "pet_axial_z": 101.65,
+      "fov_vox": 128,
+      "slab_h_vox": 104
+    }
+  ],
+  "items": [
+    {
+      "id": "pat_03",
+      "patient_hash": "6f538887f996bfaf",
+      "stem": "psma_6f538887f996bfaf_2022-05-14",
+      "ct_coronal_y": 92.5,
+      "pet_axial_z": 123.81,
+      "fov_vox": 128,
+      "slab_h_vox": 104
+    },
+    {
+      "id": "pat_08",
+      "patient_hash": "81b53d3911e09543",
+      "stem": "psma_81b53d3911e09543_2021-03-13",
+      "ct_coronal_y": 138.5,
+      "pet_axial_z": 116.42,
+      "fov_vox": 128,
+      "slab_h_vox": 104
+    },
+    {
+      "id": "pat_14",
+      "patient_hash": "80d66794f885f503",
+      "stem": "psma_80d66794f885f503_2019-05-11",
+      "ct_coronal_y": 152.5,
+      "pet_axial_z": 182.88,
+      "fov_vox": 128,
+      "slab_h_vox": 104
+    },
+    {
+      "id": "pat_01",
+      "patient_hash": "120974a1c4058f4a",
+      "stem": "psma_120974a1c4058f4a_2018-06-11",
+      "ct_coronal_y": 160.5,
+      "pet_axial_z": 143.5,
+      "fov_vox": 128,
+      "slab_h_vox": 104
+    },
+    {
+      "id": "pat_13",
+      "patient_hash": "5b644577e75785bc",
+      "stem": "psma_5b644577e75785bc_2019-02-11",
+      "ct_coronal_y": 126.5,
+      "pet_axial_z": 109.04,
+      "fov_vox": 128,
+      "slab_h_vox": 104
+    },
+    {
+      "id": "pat_09",
+      "patient_hash": "d4b471bab61342ff",
+      "stem": "psma_d4b471bab61342ff_2020-09-28",
+      "ct_coronal_y": 126.5,
+      "pet_axial_z": 123.81,
+      "fov_vox": 128,
+      "slab_h_vox": 104
+    },
+    {
+      "id": "pat_06",
+      "patient_hash": "b487a97686e64dbf",
+      "stem": "psma_b487a97686e64dbf_2019-11-18",
+      "ct_coronal_y": 124.5,
+      "pet_axial_z": 163.19,
+      "fov_vox": 128,
+      "slab_h_vox": 104
+    },
+    {
+      "id": "pat_07",
+      "patient_hash": "790ee2c577d4ceed",
+      "stem": "psma_790ee2c577d4ceed_2021-02-15",
+      "ct_coronal_y": 166.5,
+      "pet_axial_z": 168.12,
+      "fov_vox": 128,
+      "slab_h_vox": 104
+    },
+    {
+      "id": "pat_04",
+      "patient_hash": "ee0aaecb8ed1c922",
+      "stem": "psma_ee0aaecb8ed1c922_2021-08-14",
+      "ct_coronal_y": 116.5,
+      "pet_axial_z": 141.04,
+      "fov_vox": 128,
+      "slab_h_vox": 104
+    },
+    {
+      "id": "pat_15",
+      "patient_hash": "2d05f0b0476364c0",
+      "stem": "psma_2d05f0b0476364c0_2021-09-11",
+      "ct_coronal_y": 154.5,
+      "pet_axial_z": 195.19,
+      "fov_vox": 128,
+      "slab_h_vox": 104
+    },
+    {
+      "id": "pat_12",
+      "patient_hash": "90b7bff35b17cdd3",
+      "stem": "psma_90b7bff35b17cdd3_2019-03-22",
+      "ct_coronal_y": 118.5,
+      "pet_axial_z": 131.19,
+      "fov_vox": 128,
+      "slab_h_vox": 104
+    },
+    {
+      "id": "pat_11",
+      "patient_hash": "0f434739488a6988",
+      "stem": "psma_0f434739488a6988_2017-11-03",
+      "ct_coronal_y": 132.5,
+      "pet_axial_z": 111.5,
+      "fov_vox": 128,
+      "slab_h_vox": 104
+    },
+    {
+      "id": "pat_05",
+      "patient_hash": "d854b5837ca97440",
+      "stem": "psma_d854b5837ca97440_2018-06-23",
+      "ct_coronal_y": 144.5,
+      "pet_axial_z": 165.65,
+      "fov_vox": 128,
+      "slab_h_vox": 104
+    }
+  ]
+}

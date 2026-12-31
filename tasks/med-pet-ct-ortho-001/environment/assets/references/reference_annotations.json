@@ -1,0 +1,14 @@
+{
+  "ref_01": {
+    "ct_file": "ref_01_ct.png",
+    "pet_file": "ref_01_pet.png",
+    "ct_coronal_y": 122.5,
+    "pet_axial_z": 126.27
+  },
+  "ref_02": {
+    "ct_file": "ref_02_ct.png",
+    "pet_file": "ref_02_pet.png",
+    "ct_coronal_y": 118.5,
+    "pet_axial_z": 101.65
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "task_id": "med-pet-ct-ortho-001",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "airgapped": true,
+  "web_search": false,
+  "elapsed_sec": 840.1,
+  "timed_out": false,
+  "command_executions": 47,
+  "usage": {
+    "input_tokens": 4356466,
+    "cached_input_tokens": 4198363,
+    "output_tokens": 24772,
+    "reasoning_output_tokens": 15822
+  },
+  "has_answer_json": true,
+  "reward": 0,
+  "report": {
+    "task": "med-pet-ct-ortho-001",
+    "reward": 0,
+    "continuous_score": 0.5385,
+    "pass_count": 7,
+    "patient_hits": 13,
+    "total_count": 13,
+    "is_valid_bijection": true,
+    "mean_ct_y_err_px": 3.54,
+    "mean_pet_z_err_px": 13.63,
+    "thresholds": {
+      "max_row_err_px": 10.0
+    },
+    "per_item": {
+      "ct_01.png": {
+        "pass": true,
+        "patient_match": true,
+        "ct_y_err_px": 2.0,
+        "pet_z_err_px": 2.47
+      },
+      "ct_02.png": {
+        "pass": false,
+        "patient_match": true,
+        "ct_y_err_px": 10.0,
+        "pet_z_err_px": 22.16
+      },
+      "ct_03.png": {
+        "pass": false,
+        "patient_match": true,
+        "ct_y_err_px": 14.0,
+        "pet_z_err_px": 39.38
+      },
+      "ct_04.png": {
+        "pass": true,
+        "patient_match": true,
+        "ct_y_err_px": 6.0,
+        "pet_z_err_px": 4.92
+      },
+      "ct_05.png": {
+        "pass": true,
+        "patient_match": true,
+        "ct_y_err_px": 0.0,
+        "pet_z_err_px": 2.46
+      },
+      "ct_06.png": {
+        "pass": true,
+        "patient_match": true,
+        "ct_y_err_px": 2.0,
+        "pet_z_err_px": 9.85
+      },
+      "ct_07.png": {
+        "pass": true,
+        "patient_match": true,
+        "ct_y_err_px": 0.0,
+        "pet_z_err_px": 9.84
+      },
+      "ct_08.png": {
+        "pass": false,
+        "patient_match": true,
+        "ct_y_err_px": 2.0,
+        "pet_z_err_px": 19.69
+      },
+      "ct_09.png": {
+        "pass": true,
+        "patient_match": true,
+        "ct_y_err_px": 2.0,
+        "pet_z_err_px": 2.46
+      },
+      "ct_10.png": {
+        "pass": false,
+        "patient_match": true,
+        "ct_y_err_px": 6.0,
+        "pet_z_err_px": 27.07
+      },
+      "ct_11.png": {
+        "pass": false,
+        "patient_match": true,
+        "ct_y_err_px": 2.0,
+        "pet_z_err_px": 14.77
+      },
+      "ct_12.png": {
+        "pass": true,
+        "patient_match": true,
+        "ct_y_err_px": 0.0,
+        "pet_z_err_px": 7.38
+      },
+      "ct_13.png": {
+        "pass": false,
+        "patient_match": true,
+        "ct_y_err_px": 0.0,
+        "pet_z_err_px": 14.77
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+This task derives anonymized abdominal/thoracic axial CT and orthogonal coronal PSMA-PET cross-sections from the autoPET-III clinical PET/CT dataset (CC-BY-NC-4.0, University Hospital Tuebingen and LMU Munich, via autoPET-III-Lite). All volumes are strictly cropped to the abdominal and lower thoracic torso with zero head, neck, or facial anatomy.

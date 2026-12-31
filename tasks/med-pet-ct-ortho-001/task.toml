@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-pet-ct-ortho-001"
+version = "0.1.0"
+description = "90-degree orthogonal 3D cross-modal abdominal patient matching and plane intersection localization between axial CT and asymmetrically cropped coronal PSMA-PET"
+keywords = ["vle", "superhuman-vision", "nuclear-medicine", "psma-pet", "abdominal-ct", "3d-orthogonal", "cross-modal", "D02", "med"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "autopet_iii"
+source_id = "autoPET-III-PSMA-PET-CT-Abdomen"
+source_license = "CC-BY-NC-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 30
+image_resolution = "256x256"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 13/13 blind axial abdominal CT slices match their exact orthogonal coronal PSMA-PET patient as a valid bijection with both ct_coronal_y and pet_axial_z errors <= 10.0 px"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
