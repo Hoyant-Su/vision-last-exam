@@ -26,7 +26,12 @@ def reject_nonfinite(val: str):
 
 
 def is_valid_number(val) -> bool:
-    return isinstance(val, (int, float)) and not isinstance(val, bool) and math.isfinite(float(val))
+    if isinstance(val, bool) or not isinstance(val, (int, float)):
+        return False
+    try:
+        return math.isfinite(float(val))
+    except OverflowError:
+        return False
 
 
 def circular_error_deg(pred_deg: float, gt_deg: float) -> float:
@@ -46,8 +51,8 @@ def fail_result(reason: str, reward_path: Path, report_path: Path) -> None:
         "error": reason,
     }
     reward_path.write_text("0\n", encoding="utf-8")
-    report_path.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
-    print(f"FAIL: {reason}")
+    report_path.write_text(json.dumps(report, indent=2, ensure_ascii=True) + "\n", encoding="utf-8")
+    print("FAIL:", reason.encode("ascii", "backslashreplace").decode("ascii"))
 
 
 def main() -> int:
@@ -163,7 +168,7 @@ def main() -> int:
         "per_item": per_item,
     }
     reward_path.write_text(f"{reward}\n", encoding="utf-8")
-    report_path.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    report_path.write_text(json.dumps(report, indent=2, ensure_ascii=True) + "\n", encoding="utf-8")
     print(f"pass={pass_count}/{total} parent_hits={parent_hits}/{total} bijection={is_bijection} -> reward={reward}")
     return 0
 
